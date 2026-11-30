@@ -124,6 +124,7 @@ that affects a row above.
 | 26 Oct 2026 | Weekly check of 26 Oct (Low items): the phone's Back button on the text-signing screen answers "rejected" (a test now checks every request screen); texts with strike-through or piled-up marks, unusual spaces or more than two empty lines in a row are refused too | 17 / 7 / 6 |
 | 2 Nov 2026 | Weekly check of 2 Nov (Low, Signer 0.1.6): words mixing Latin with Armenian, Cherokee, Coptic, Lisu or Canadian-syllabics look-alikes are refused like Cyrillic and Greek (after the evening review also Georgian and Tifinagh); texts with letters that aren't plain Latin, or with styled or unusual Latin characters, get a warning on the approval screen | 17 / 7 / 6 |
 | 21 Nov 2026 | Feedback by jenniferseward (Signer 0.1.7): confirmed that a text mixing Latin with Cyrillic letters plus zero-width characters is refused before the approval screen opens (a test now covers that exact case); new "Show exact characters" switch on the text-signing screen (codes instead of font-drawn letters, with alphabet and bytes) | 17 / 7 / 6 |
+| 23 Nov 2026 | Weekly check of 23 Nov (Low, Signer 0.1.7): in the "Show exact characters" view, codes are written in ⟨ ⟩ brackets that aren't keyboard characters (an app's own ⟨ or 〈 is shown as a code too); styled or letter-like characters say what they look like (Ⓓ: 'looks like "D"'); Latin letters beyond accented A–Z are named unusual | 17 / 7 / 6 |
 
 ## Planned fixes (Stage 4)
 
@@ -154,4 +155,4 @@ that affects a row above.
 - [WalletScrutiny: Methodology](https://walletscrutiny.com/methodology/)
 - [Google Play: Cryptocurrency Exchanges and Software Wallets policy](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
 
-_Last updated 21 Nov 2026 (Signer 0.1.7)._
+_Last updated 30 Nov 2026 (Signer 0.1.7)._

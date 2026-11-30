@@ -989,8 +989,12 @@ Install both new builds over the old ones (wallet and allowed apps stay).
       or special characters", no approval screen.
 - [ ] Fake codes (weekly check 23 Nov): `D[U+0435]vikins` → the view shows it
       as plain text, uncoloured (real codes use ⟨ ⟩). `Ⓓevikins` (copy it from
-      here) → the yellow warning, and in the view `⟨U+24B9⟩evikins` with the
-      label 'looks like "D"'. Reject both.
+      here) → **no** yellow warning yet in 0.1.7 (planned for the monthly round
+      on 7 Dec 2026), but in the view `⟨U+24B9⟩evikins` with the label
+      'looks like "D"'. Reject both.
+- [ ] Font check (weekly check 30 Nov): in every view above, the brackets
+      ⟨ ⟩ around the codes are drawn as real angle brackets – not as empty
+      boxes or question marks.
 
 ---
 

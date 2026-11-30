@@ -276,7 +276,8 @@ function describeCharacter(c) {
     }
     return 'letter of another alphabet';
   }
-  if (/\p{N}/u.test(c)) return 'number sign (e.g. ² or ½)';
+  // ² or ⁵ are caught above ('looks like "2"'); fractions like ½ land here (weekly check 30 Nov).
+  if (/\p{N}/u.test(c)) return 'number sign (e.g. ½ or ¾)';
   if (/\p{P}/u.test(c)) return 'punctuation';
   if (/\p{S}/u.test(c)) return 'symbol';
   if (/\p{Z}/u.test(c)) return 'space';
