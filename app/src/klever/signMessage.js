@@ -137,13 +137,39 @@ const LOOK_ALIKE_RANGES = [
   [0x24EB, 0x24F4, 11],    // negative circled ⓫–⓴ (8 Dec)
   [0x24F5, 0x24FE, 1],     // double circled ⓵–⓾ (8 Dec)
   [0x24FF, 0x24FF, 0],     // negative circled zero ⓿ (8 Dec)
-  [0x1F10B, 0x1F10C, 0, 0], // dingbat circled zeros 🄋 🄌, both 0 (8 Dec)
+  [0x1F10B, 0x1F10D, 0, 0], // dingbat circled zeros 🄋 🄌 and circled slashed zero 🄍, all 0 (8 Dec)
   [0x3248, 0x324F, 10, 10], // circled tens on a black square ㉈–㉏ = 10, 20 … 80 (8 Dec)
   [0x1369, 0x1371, 1],     // Ethiopic digits ፩–፱
 ];
 // What NFKC may turn a look-alike into: plain letters/digits, optionally in
-// brackets or followed by a dot – ⒈ → "1.", ⑴ → "(1)", ⒜ → "(a)", Ⓓ → "D".
-const PLAIN_FORM = /^\(?[A-Za-z0-9]+[.)]?$/;
+// brackets, with dots, commas, colons or slashes between or after them –
+// ⒈ → "1.", ⑴ → "(1)", Ⓓ → "D", 🄁 → "0,", ㏂ → "a.m.", ℅ → "c/o",
+// 🄪 → "〔S〕" (second extra check 8 Dec). ½ ("1⁄2", fraction slash) isn't one.
+const PLAIN_FORM = /^[([\u3014]?[A-Za-z0-9]+(?:[.,:/][A-Za-z0-9]*)*[)\]\u3015]?$/;
+
+/*
+ * Latin letters beyond A–Z that are ordinary letters of living languages
+ * (German, Danish/Norwegian, French, Icelandic, Polish, Croatian, Maltese,
+ * Sami, Turkish): no warning, calm label. Every other Latin letter that isn't
+ * plain A–Z with accents counts as unusual – warned AND labelled so, from the
+ * same rule (latinKind), so warning and label always agree (second extra
+ * check 8 Dec 2026: Ɩ ƅ ȷ ĸ had no warning, ŀ ǆ a warning but a calm label).
+ */
+const ORDINARY_LATIN = /[ßẞæÆøØœŒðÐþÞłŁđĐħĦŋŊıŧŦ]/u;
+
+/**
+ * latinKind — for a Latin letter: 'accented' (é = e + ´), 'ordinary' (ß, ø …)
+ * or 'unusual' (everything else, e.g. ǀ ꜱ Ɩ ŀ ǆ); null if c isn't a Latin
+ * letter. Used by both otherLetters (warning) and describeCharacter (label).
+ */
+function latinKind(c) {
+  if (!LATIN.test(c) || !/\p{L}/u.test(c)) return null;
+  if (/^[A-Za-z]$/.test(c)) return 'accented'; // plain (never asked; kept safe)
+  if (c.normalize('NFKC') !== c.normalize('NFC') || UNUSUAL_LATIN.test(c)) return 'unusual';
+  if (ORDINARY_LATIN.test(c)) return 'ordinary';
+  const base = c.normalize('NFD').replace(/\p{M}/gu, '');
+  return /^[A-Za-z]$/.test(base) ? 'accented' : 'unusual';
+}
 
 /**
  * looksLike — which plain letters or digits a character imitates, or null.
@@ -244,8 +270,9 @@ export function otherLetters(text) {
     if (MATH_GREEK.test(c)) { found.add('Greek'); continue; }
     const alphabet = ALPHABETS.find(([, re]) => re.test(c));
     if (alphabet) { found.add(alphabet[0]); continue; }
-    if (UNUSUAL_LATIN.test(c) || c.normalize('NFKC') !== c) { found.add(STYLED_LABEL); continue; }
-    if (LATIN.test(c)) continue;
+    const kind = latinKind(c);
+    if (kind === 'unusual' || (!kind && (UNUSUAL_LATIN.test(c) || c.normalize('NFKC') !== c))) { found.add(STYLED_LABEL); continue; }
+    if (kind) continue; // accented or ordinary Latin letter
     found.add('another alphabet');
   }
   return [...found];
@@ -331,15 +358,15 @@ function describeCharacter(c) {
     const alphabet = ALPHABETS.find(([, re]) => re.test(c));
     if (alphabet) return `${alphabet[0]} letter`;
     if (LATIN.test(c)) {
-      // A plain letter with accents (é = e + ´): its base is A–Z. Everything else
-      // Latin (ß, ø, ǀ, ꜱ, phonetic letters …) is named as unusual, because some of
-      // these look exactly like plain letters (ǀ like l, ꜱ like s) – weekly check 23 Nov.
-      const base = c.normalize('NFD').replace(/\p{M}/gu, '');
-      if (/^[A-Za-z]$/.test(base)) return 'Latin letter with accent';
-      // Only the blocks the warning also flags get the worrying wording; ß, ø,
-      // æ, ł, ð … are ordinary letters of other languages (weekly check 8 Dec 2026).
-      if (UNUSUAL_LATIN.test(c)) return 'unusual Latin letter (some look exactly like plain ones, e.g. ǀ like l)';
-      return 'Latin letter beyond A–Z (e.g. ß, ø, æ)';
+      // A plain letter with accents (é = e + ´): its base is A–Z. Ordinary letters
+      // of other languages (ß, ø, æ …) get a calm label (8 Dec). Everything else is
+      // named as unusual, because some look exactly like plain letters (ǀ like l,
+      // ꜱ like s, Ɩ like l) – weekly check 23 Nov. Same rule as the warning
+      // (latinKind), so the two always agree.
+      const kind = latinKind(c);
+      if (kind === 'accented') return 'Latin letter with accent';
+      if (kind === 'ordinary') return 'Latin letter beyond A–Z (e.g. ß, ø, æ)';
+      return 'unusual Latin letter (some look exactly like plain ones, e.g. ǀ like l)';
     }
     return 'letter of another alphabet';
   }

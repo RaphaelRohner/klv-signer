@@ -360,3 +360,38 @@ test('look-alikes, completed (extra check 8 Dec 2026): every circled/squared num
   assert.match(what('ǀ'), /^unusual Latin letter/);
   assert.match(what('ꜱ'), /^unusual Latin letter/);
 });
+
+test('warning and label agree for EVERY character (second extra check 8 Dec 2026)', () => {
+  // Calm labels never come with the yellow warning, and worrying labels never come
+  // without it – checked over all of Unicode up to U+1FFFF, so a new gap between the
+  // two can't hide in some corner of it.
+  const what = (c) => characterView(c).special[0].what;
+  const worrying = (w) => w.startsWith('looks like') || w.startsWith('unusual Latin');
+  const calm = (w) => w === 'Latin letter with accent' || w.startsWith('Latin letter beyond');
+  const disagree = [];
+  for (let cp = 0x80; cp <= 0x1FFFF; cp++) {
+    if (cp >= 0xD800 && cp <= 0xDFFF) continue;
+    const c = String.fromCodePoint(cp);
+    if (/[\p{M}\p{C}\p{Z}]/u.test(c)) continue; // marks, controls, spaces: refused or not letters
+    const w = what(c);
+    const warned = otherLetters('a' + c).length > 0;
+    if ((worrying(w) && !warned) || (calm(w) && warned)) disagree.push(cp.toString(16));
+  }
+  assert.deepEqual(disagree, []);
+  // the cases from the report
+  for (const c of ['Ɩ', 'Ƽ', 'ƅ', 'ȷ', 'ĸ', 'ŀ', 'ǆ']) { // Ɩ Ƽ ƅ ȷ ĸ ŀ ǆ
+    assert.deepEqual(otherLetters('a' + c), ['styled or unusual Latin'], c);
+    assert.match(what(c), /^unusual Latin letter/, c);
+  }
+  for (const [c, plain] of [[ch(0x1F101), '0,'], [ch(0x1F10A), '9,'], [ch(0x1F10D), '0'], ['㏂', 'a.m.'], ['㏘', 'p.m.'], ['℅', 'c/o']]) {
+    assert.equal(looksLike(c), plain, c.codePointAt(0).toString(16));
+    assert.deepEqual(otherLetters('a' + c), ['styled or unusual Latin'], c);
+  }
+  assert.equal(looksLike(ch(0x1F12A)), '〔S〕'); // 🄪 → 〔S〕
+  // ordinary letters stay calm and unwarned; ½ stays a number sign
+  for (const c of ['ß', 'ẞ', 'ø', 'æ', 'œ', 'ð', 'þ', 'ł', 'đ', 'ħ', 'ŋ', 'ı']) {
+    assert.deepEqual(otherLetters('a' + c), [], c);
+    assert.equal(what(c), 'Latin letter beyond A–Z (e.g. ß, ø, æ)', c);
+  }
+  assert.equal(what('½'), 'number sign (e.g. ½ or ¾)');
+});

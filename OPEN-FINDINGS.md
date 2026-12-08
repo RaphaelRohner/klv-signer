@@ -42,19 +42,33 @@ part of what's signed, or concerns transactions, keys or the Android side.
   services to put their name and a one-time number in the text.
 
 ## Fixed
+- 8 Dec 2026 — Second extra check of 8 Dec (3 Low docs, 3 Low collected; fixed
+  at once in 0.1.7): one rule (`latinKind`) now decides both the warning and
+  the label for every Latin letter: accented A–Z and a short list of
+  ordinary letters (ß ẞ æ ø œ ð þ ł đ ħ ŋ ı ŧ) are calm and unwarned,
+  every other Latin letter is warned and labelled "unusual" (Ɩ ƅ Ƽ ȷ ĸ were
+  unwarned with a calm label, ŀ ǆ warned with a calm label). Unicode short
+  forms with commas, dots, colons or slashes count as look-alikes (🄁–🄊
+  "0,"–"9,", ㏂ "a.m.", ㏘ "p.m.", ℅ "c/o", 🄪 "〔S〕"), and 🄍 as "0". A test
+  now checks over all of Unicode up to U+1FFFF that no character has a calm
+  label with a warning or a worrying label without one. A sweep after the fix
+  left only unit signs like ℃ ㎍ ㏀ (they mix ° μ Ω ∕ with letters and can't
+  spell a name) and the fractions ½ ¼ (number signs) unwarned. SECURITY.md
+  footer date and two wording points corrected.
 - 8 Dec 2026 — Extra check of 8 Dec (3 Low, collected; fixed at once in 0.1.7):
   (1) ⓿, ⓫–⓴, 🄋, 🄌 got no warning – every Unicode character named a
   circled/squared/negative/dingbat digit, number or letter was then checked
   against looksLike, and the 34 still missing were added (also ⓵–⓾, ㉈–㉏,
   🆊, 🆥, and ⱻ via Latin Extended-C); (2) a test now checks the ™ ª º
   warning; (3) ß, ø, æ … are labelled "Latin letter beyond A–Z" instead of
-  the worrying "unusual Latin letter", which stays for the blocks the warning
-  flags (ǀ, ꜱ …). Test "look-alikes, completed (extra check 8 Dec 2026)".
+  the worrying "unusual Latin letter" (corrected after the second extra check:
+  at first 15 warned letters like ŀ ǆ got the calm label – see the entry above). Test "look-alikes, completed (extra check 8 Dec 2026)".
 - 8 Dec 2026 — Monthly round of 7 Dec (Signer 0.1.7): look-alikes now get the
   yellow warning and a "looks like" label, from one shared helper
   (`looksLike` in signMessage.js) so warning and label can't drift apart:
   `ǀ` `ꜱ` (9 Nov: click letters and Latin Extended-D/E/F/G now count as
-  "styled or unusual Latin"); circled and squared letters `Ⓓ` `🄳` (9 Nov);
+  "styled or unusual Latin" and are labelled "unusual Latin letter", not
+  "looks like" – corrected wording, second extra check 8 Dec); circled and squared letters `Ⓓ` `🄳` (9 Nov);
   `🅳` `🅓` and flag letters `🇩` (7 Dec: were labelled "symbol");
   `⒈` `⑴` `❶` `➀` `➊` (7 Dec: were "number sign"; now 'looks like "1."' etc.);
   superscripts and other look-alike digits `¹` `²` `፩` (7 Dec: no warning).
