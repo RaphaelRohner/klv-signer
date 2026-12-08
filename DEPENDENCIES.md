@@ -12,10 +12,11 @@ toolkit it's built with), and a short list of crypto libraries. All packages
 come from the official npm registry and are locked to exact versions with
 integrity hashes (`package-lock.json`), so a build can't silently pick up a
 changed package. `npm audit` finds **no problems in anything that goes into
-the app.** It does list 25 findings (18 "high", 7 "moderate", re-checked 6 Oct
-2026), but they all come from four advisories in Expo's build tools (mostly its
-command-line tool `@expo/cli`), which run on the Mac and never end up in the
-app (see finding 1). And since the Signer has no internet permission, even a harmful
+the app.** It does list 14 findings (1 "critical", 5 "high", 8 "moderate",
+`npm audit --omit=dev`, re-checked 8 Dec 2026), but they all come from
+advisories in the tools that build and debug the app on the Mac (mostly
+Expo's command-line tool `@expo/cli` and the bundler Metro), which never end
+up in the app (see finding 1; the "critical" one only affects Windows). And since the Signer has no internet permission, even a harmful
 package couldn't send anything out.
 
 ## What ends up in the app
@@ -50,8 +51,13 @@ package couldn't send anything out.
 
 ## Findings
 
-1. **`npm audit` (re-checked 6 Oct 2026): 0 critical, 18 high, 7 moderate,
-   none in the app itself.** All come from four advisories in build tools:
+1. **`npm audit --omit=dev` (re-checked 8 Dec 2026): 1 critical, 5 high,
+   8 moderate, none in the app itself** (6 Oct 2026: 0 / 18 / 7). The
+   packages named: `cross-spawn`, `ws`, `zod`, `node-forge`, `source-map-js`,
+   `terser`, `glob`, `minimatch`, `uuid`/`xcode`, plus `expo`, `@expo/cli`,
+   `@expo/config-plugins` and `@expo/fingerprint`, which are only listed
+   because they contain these tools. They come from these advisories, all in
+   build tools:
    - [GHSA-vfj7-8cjw-p6xm](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm)
      in `braces` 3.0.3 (a deeply nested file pattern can crash it), used by
      `micromatch` → `@expo/metro-file-map` → `@expo/cli`, the tool that

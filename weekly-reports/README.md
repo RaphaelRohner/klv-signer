@@ -16,4 +16,8 @@ history behind it. Nothing in them is secret (no keys, no passwords).
 | [19 Oct 2026](2026-10-19.md) | All fine (2 Low, docs) | Both fixed 19 Oct; missed the open 12 Oct Medium (see file) |
 | [26 Oct 2026](2026-10-26.md) | Something needs a look (6 Low; tests couldn't run in its sandbox) | 3 fixed 26 Oct, 2 accepted, 1 open (not security) |
 | [2 Nov 2026](2026-11-02.md) | Something needs a look (1 Low; new build-tool warnings; tests couldn't run in its sandbox) | Warnings accepted, Low fixed in 0.1.6; tests run on the Mac (150 pass); GitHub now runs the tests |
+| [9 Nov 2026](2026-11-09.md) | Something needs a look (2 Low docs; 2 look-alike variants collected) | Both docs fixed 9 Nov (5a7d5a6); variants for the monthly round |
+| [16 Nov 2026](2026-11-16.md) | All fine | SECURITY.md date fixed (0b04784) |
+| [23 Nov 2026](2026-11-23.md) | All fine (2 new variants collected) | Both fixed before 0.1.7 release (33e4303) |
+| [30 Nov 2026](2026-11-30.md) | Report not saved (see file) | Doc fixes before the 0.1.7 phone test (58b8d75); 155 tests pass |
 | [7 Dec 2026](2026-12-07.md) | Something needs a look (3 new build-tool warnings, 5 monthly-round look-alikes, 1 open Low) | Warnings documented, look-alikes fixed in 0.1.7 (8 Dec), Low still open |

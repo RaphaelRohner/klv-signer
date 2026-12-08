@@ -113,8 +113,12 @@ Report only: do NOT change, commit, push or open pull requests or issues anywher
    braces/micromatch, node-forge, uuid, zod, deepmerge, glob and minimatch
    under Expo's build tools (the @expo/* build tools only, e.g. @expo/cli,
    @expo/config, @expo/config-plugins, @expo/fingerprint,
-   @expo/metro-config, @expo/code-signing-certificates), and source-map-js
-   under postcss/@expo/metro-config (build tools only, DEPENDENCIES.md
+   @expo/metro-config, @expo/code-signing-certificates), source-map-js
+   under postcss/@expo/metro-config, and (since 8 Dec 2026) cross-spawn and
+   terser under the @expo/* build tools and metro, and ws under the @expo/*
+   build tools, metro, react-native and react-devtools-core – ws only while
+   no file in react-native itself loads it (grep for require('ws') /
+   from 'ws'; flag it if one does) (build tools only, DEPENDENCIES.md
    finding 1). Flag anything else, especially in packages that end up in
    the app – including @expo/* packages that are part of the app itself,
    such as @expo/dom-webview and @expo/log-box (DEPENDENCIES.md item 7).
