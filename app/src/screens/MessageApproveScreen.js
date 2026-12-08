@@ -208,7 +208,8 @@ export default function MessageApproveScreen({
 /**
  * CharacterView — the text with every non-plain character as its code, and a
  * list of those characters (see characterView in klever/signMessage.js).
- * Codes are highlighted, so a single odd letter in a long word stands out.
+ * Codes are highlighted (colour, bold, underline, shaded background), so a
+ * single odd letter in a long word stands out, also without seeing colour.
  */
 function CharacterView({ view }) {
   return (
@@ -229,7 +230,8 @@ function CharacterView({ view }) {
       ) : (
         <>
           <Text style={[styles.charNote, { marginTop: 10 }]}>
-            Characters that aren't plain keyboard characters (A–Z, a–z, 0–9, punctuation, normal space):
+            Characters that aren't plain keyboard characters (A–Z, a–z, 0–9, punctuation, normal space).
+            Real codes are underlined on a shaded background; an app can't fake that by typing "U+…" itself:
           </Text>
           {view.special.map((c) => (
             <View key={c.code} style={styles.charRow}>
@@ -273,7 +275,13 @@ const styles = StyleSheet.create({
     backgroundColor: colors.card, borderColor: colors.border, borderWidth: 1, borderRadius: 12,
     padding: 12, marginVertical: 8,
   },
-  code: { color: colors.warning, fontFamily: 'monospace', fontWeight: '600' },
+  // Real codes: yellow and bold, and (weekly check 30 Nov, round of 8 Dec 2026)
+  // also underlined on a shaded background, so they differ from text an app
+  // typed itself (e.g. "<U+0435>") even for someone who can't see the colour.
+  code: {
+    color: colors.warning, fontFamily: 'monospace', fontWeight: '600',
+    backgroundColor: colors.raised, textDecorationLine: 'underline',
+  },
   charNote: { color: colors.muted, fontSize: 12 },
   charRow: { flexDirection: 'row', alignItems: 'center', marginTop: 8 },
   charGlyph: {

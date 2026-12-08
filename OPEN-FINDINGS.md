@@ -53,6 +53,12 @@ part of what's signed, or concerns transactions, keys or the Android side.
   Also new: `™`, `ª`, `º` and similar Unicode short forms now get the
   yellow warning too (their plain form is letters). ½, €, ß, ø, æ, é stay
   plain. Test "look-alikes (weekly check 7 Dec 2026)".
+- 8 Dec 2026 — Collected by the weekly check of 30 Nov but not written down
+  here at the time (found again on 8 Dec): an app could type a fake code with
+  keyboard brackets ("D<U+0435>vikins"); in monospace `<` looks like `⟨`, and
+  real codes differed only by colour and bold (hard for colour-blind users).
+  Real codes are now also underlined on a shaded background, and the screen
+  says so. Test in screens.test.js.
 - 23 Nov 2026 — Two collected variants of the new "Show exact characters"
   view (weekly check 23 Nov; fixed before releasing 0.1.7, Raphael): real
   codes now use the brackets ⟨ ⟩, which aren't keyboard characters – an

@@ -987,8 +987,9 @@ Install both new builds over the old ones (wallet and allowed apps stay).
       Cyrillic е **and** an invisible zero-width space at the end) into the
       example app's "Sign a text" box → refused straight away with "invisible
       or special characters", no approval screen.
-- [ ] Fake codes (weekly check 23 Nov): `D[U+0435]vikins` → the view shows it
-      as plain text, uncoloured (real codes use ⟨ ⟩). `Ⓓevikins` (copy it from
+- [ ] Fake codes (weekly checks 23 and 30 Nov): `D[U+0435]vikins` and
+      `D<U+0435>vikins` → the view shows both as plain text: not yellow, not
+      underlined, no shaded background (real codes use ⟨ ⟩ and have all three). `Ⓓevikins` (copy it from
       here) → the yellow warning "styled or unusual Latin" (since the monthly
       round of 7 Dec 2026), and in the view `⟨U+24B9⟩evikins` with the label
       'looks like "D"'. Reject both.

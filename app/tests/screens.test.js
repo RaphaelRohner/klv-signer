@@ -36,3 +36,13 @@ test('the phone\'s Back button answers "no" on every request screen (weekly chec
   assert.deepEqual(missing, [], `request screens without a Back answer: ${missing.join(', ')}`);
 });
 
+
+test('real codes in "Show exact characters" don\'t rely on colour alone (weekly check 30 Nov 2026)', () => {
+  // An app can type "<U+0435>" itself; in monospace < looks like ⟨. Real codes must
+  // differ without colour too: underlined, on a shaded background.
+  const screen = readFileSync(fileURLToPath(new URL('../src/screens/MessageApproveScreen.js', import.meta.url)), 'utf8');
+  const code = screen.match(/\n {2}code: \{([\s\S]*?)\n {2}\},/);
+  assert.ok(code, 'styles.code not found');
+  assert.match(code[1], /textDecorationLine: 'underline'/);
+  assert.match(code[1], /backgroundColor: colors\.\w+/);
+});
