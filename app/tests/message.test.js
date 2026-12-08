@@ -21,7 +21,7 @@ import {
 import { blake2b } from '@noble/hashes/blake2.js';
 import { keccak_256 } from '@noble/hashes/sha3.js';
 import {
-  characterView, checkMessageText, otherLetters, signWalletMessage, MESSAGE_MAX_CHARS, MESSAGE_MAX_LINES, CODE_OPEN, CODE_CLOSE,
+  characterView, checkMessageText, looksLike, otherLetters, signWalletMessage, MESSAGE_MAX_CHARS, MESSAGE_MAX_LINES, CODE_OPEN, CODE_CLOSE,
 } from '../src/klever/signMessage.js';
 import { ACTIONS, ERRORS, checkRequest, messageSignedReply, PROTOCOL_VERSION } from '../src/requests/protocol.js';
 
@@ -283,4 +283,43 @@ test('weekly check (23 Nov 2026): codes can\'t be faked, and look-alikes are lab
   assert.match(what('\uA731'), /^unusual Latin letter/); // small-capital s
   assert.equal(what('\u00E9'), 'Latin letter with accent'); // é
   assert.equal(what('\u0663'), 'digit that isn\'t 0–9'); // Arabic-Indic 3
+});
+
+test('look-alikes (weekly check 7 Dec 2026): warning and label for every one, same helper', () => {
+  const W = ['styled or unusual Latin'];
+  const what = (c) => characterView(c).special[0].what;
+  // [character, what it imitates] – each from the report of 7 Dec 2026
+  const cases = [
+    ['Ⓓ', 'D'],      // Ⓓ circled
+    [ch(0x1F133), 'D'],   // 🄳 squared
+    [ch(0x1F173), 'D'],   // 🅳 negative squared (no Unicode plain form)
+    [ch(0x1F153), 'D'],   // 🅓 negative circled
+    [ch(0x1F1E9), 'D'],   // 🇩 regional-indicator (flag) letter
+    ['¹', '1'],      // ¹
+    ['²', '2'],      // ²
+    ['⒈', '1.'],     // ⒈
+    ['⑴', '(1)'],    // ⑴
+    ['❶', '1'],      // ❶
+    ['❿', '10'],     // ❿
+    ['➀', '1'],      // ➀
+    ['➊', '1'],      // ➊
+    ['፩', '1'],      // ፩ Ethiopic one
+    ['፱', '9'],      // ፱ Ethiopic nine
+  ];
+  for (const [c, plain] of cases) {
+    const code = c.codePointAt(0).toString(16);
+    assert.equal(looksLike(c), plain, code);
+    assert.equal(what(c), `looks like "${plain}" (styled or letter-like character)`, code);
+    assert.deepEqual(otherLetters('Sign in ' + c), W, code);
+  }
+  // ǀ and ꜱ: no plain form, but now in the warning's "unusual Latin" list
+  assert.deepEqual(otherLetters('Dev' + 'ǀ' + 'kins'), W); // ǀ looks like l
+  assert.deepEqual(otherLetters('Klever' + 'ꜱ'), W);        // ꜱ looks like s
+  // Plain and normal text stays without a warning or look-alike
+  for (const c of ['D', '1', '.', ' ', 'é', 'ü', 'ß', 'ø', 'æ', 'ı', '½', '€']) {
+    assert.equal(looksLike(c), null, c);
+  }
+  assert.deepEqual(otherLetters('Gr' + ch(0xfc) + ch(0xdf) + 'e 2026, 5 ' + ch(0x20ac) + ', ' + ch(0xbd)), []);
+  assert.equal(looksLike(''), null);
+  assert.equal(looksLike(undefined), null);
 });

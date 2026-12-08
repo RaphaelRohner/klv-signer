@@ -989,9 +989,13 @@ Install both new builds over the old ones (wallet and allowed apps stay).
       or special characters", no approval screen.
 - [ ] Fake codes (weekly check 23 Nov): `D[U+0435]vikins` → the view shows it
       as plain text, uncoloured (real codes use ⟨ ⟩). `Ⓓevikins` (copy it from
-      here) → **no** yellow warning yet in 0.1.7 (planned for the monthly round
-      on 7 Dec 2026), but in the view `⟨U+24B9⟩evikins` with the label
+      here) → the yellow warning "styled or unusual Latin" (since the monthly
+      round of 7 Dec 2026), and in the view `⟨U+24B9⟩evikins` with the label
       'looks like "D"'. Reject both.
+- [ ] Look-alikes (monthly round 7 Dec 2026): copy `🅳evikins ❶ Kǀever` from
+      here → the yellow warning "styled or unusual Latin". In the view: 🅳 as
+      'looks like "D"', ❶ as 'looks like "1"', ǀ as "unusual Latin letter".
+      Then `Grüße 2026` → **no** yellow warning. Reject both.
 - [ ] Font check (weekly check 30 Nov): in every view above, the brackets
       ⟨ ⟩ around the codes are drawn as real angle brackets – not as empty
       boxes or question marks.

@@ -108,8 +108,56 @@ const LOOK_ALIKE_ALPHABET = /[\p{Script=Cyrillic}\p{Script=Greek}\p{Script=Armen
 const LETTER_OR_NUMBER = /[\p{L}\p{Nd}\p{Nl}]/u;
 const PLAIN_DIGIT = /[0-9]/;
 const MATH_GREEK = /[\u{1D6A8}-\u{1D7CB}]/u;
-const UNUSUAL_LATIN = /[\u0250-\u02AF\u1D00-\u1DBF\u2100-\u218F\uFF21-\uFF3A\uFF41-\uFF5A\u{1D400}-\u{1D6A5}\u{1D7CE}-\u{1D7FF}]/u;
+// Weekly check 7 Dec 2026: also the click letters ǀ ǁ ǂ ǃ (ǀ looks like l) and the
+// Latin Extended-D/E/F/G blocks (small capitals like ꜱ, which looks like s).
+const UNUSUAL_LATIN = /[\u01C0-\u01C3\u0250-\u02AF\u1D00-\u1DBF\u2100-\u218F\uA720-\uA7FF\uAB30-\uAB6F\uFF21-\uFF3A\uFF41-\uFF5A\u{10780}-\u{107BF}\u{1D400}-\u{1D6A5}\u{1D7CE}-\u{1D7FF}\u{1DF00}-\u{1DFFF}]/u;
 const STYLED_LABEL = 'styled or unusual Latin';
+
+/*
+ * Look-alikes that Unicode does NOT map to a plain letter or digit (they have
+ * no "compatibility" form), so NFKC can't name them (weekly check 7 Dec 2026):
+ * [first code, last code, plain character of the first code]. Codes in between
+ * count up from there (🅰 A, 🅱 B …). A plain text of more than one character
+ * (like '10') is used for that single code only.
+ */
+const LOOK_ALIKE_RANGES = [
+  [0x1F150, 0x1F169, 'A'], // negative circled capitals 🅐–🅩
+  [0x1F170, 0x1F189, 'A'], // negative squared capitals 🅰–🆉
+  [0x1F1E6, 0x1F1FF, 'A'], // regional-indicator (flag) letters 🇦–🇿
+  [0x2776, 0x277E, '1'],   // dingbat negative circled digits ❶–❾
+  [0x277F, 0x277F, '10'],  // ❿
+  [0x2780, 0x2788, '1'],   // dingbat circled sans-serif digits ➀–➈
+  [0x2789, 0x2789, '10'],  // ➉
+  [0x278A, 0x2792, '1'],   // dingbat negative circled sans-serif digits ➊–➒
+  [0x2793, 0x2793, '10'],  // ➓
+  [0x1369, 0x1371, '1'],   // Ethiopic digits ፩–፱
+];
+// What NFKC may turn a look-alike into: plain letters/digits, optionally in
+// brackets or followed by a dot – ⒈ → "1.", ⑴ → "(1)", ⒜ → "(a)", Ⓓ → "D".
+const PLAIN_FORM = /^\(?[A-Za-z0-9]+[.)]?$/;
+
+/**
+ * looksLike — which plain letters or digits a character imitates, or null.
+ * One answer for both the yellow warning (otherLetters) and the labels of
+ * "Show exact characters" (describeCharacter), so the two can't drift apart
+ * (weekly check 7 Dec 2026: ¹ ² ⒈ ❶ ፩ Ⓓ 🅳 🇩 got no warning or only "symbol").
+ * Plain keyboard characters and accented letters (é, ü …) return null.
+ *
+ * @param {string} c  one character
+ * @returns {string|null}  e.g. 'D' for Ⓓ, '1.' for ⒈, '1' for ❶
+ */
+export function looksLike(c) {
+  if (typeof c !== 'string' || c.length === 0) return null;
+  const cp = c.codePointAt(0);
+  if (cp >= 0x20 && cp <= 0x7e) return null; // plain keyboard character
+  for (const [from, to, first] of LOOK_ALIKE_RANGES) {
+    if (cp >= from && cp <= to) {
+      return first.length === 1 ? String.fromCharCode(first.charCodeAt(0) + (cp - from)) : first;
+    }
+  }
+  const plain = c.normalize('NFKC');
+  return plain !== c && PLAIN_FORM.test(plain) ? plain : null;
+}
 const ALPHABETS = [
   ['Cyrillic', /\p{Script=Cyrillic}/u],
   ['Greek', /\p{Script=Greek}/u],
@@ -177,7 +225,11 @@ export function checkMessageText(text) {
 export function otherLetters(text) {
   const found = new Set();
   for (const c of typeof text === 'string' ? text : '') {
-    if (!LETTER_OR_NUMBER.test(c) || PLAIN_DIGIT.test(c)) continue;
+    if (PLAIN_DIGIT.test(c)) continue;
+    // Look-alikes first: Ⓓ, ¹, ⒈, ❶, 🅳 … are "symbols" or "other numbers" to
+    // Unicode, so the letter test below would skip them (weekly check 7 Dec 2026).
+    if (looksLike(c)) { found.add(STYLED_LABEL); continue; }
+    if (!LETTER_OR_NUMBER.test(c)) continue;
     if (MATH_GREEK.test(c)) { found.add('Greek'); continue; }
     const alphabet = ALPHABETS.find(([, re]) => re.test(c));
     if (alphabet) { found.add(alphabet[0]); continue; }
@@ -259,8 +311,9 @@ function describeCharacter(c) {
   // Characters that Unicode itself treats as a styled form of plain letters or
   // digits: say WHAT they look like (weekly check 23 Nov 2026: "symbol" for
   // Ⓓ made a look-alike sound harmless). E.g. Ⓓ → D, 𝐂 → C, ＡＢＣ → A, Ⅷ → VIII.
-  const looks = c.normalize('NFKC');
-  if (looks !== c && /^[A-Za-z0-9]+$/.test(looks)) return `looks like "${looks}" (styled or letter-like character)`;
+  // Since 7 Dec 2026 via looksLike, which also knows ❶ 🅳 🇩 ፩ and ⒈ → "1.".
+  const looks = looksLike(c);
+  if (looks) return `looks like "${looks}" (styled or letter-like character)`;
   if (/\p{Nd}/u.test(c)) return 'digit that isn\'t 0–9'; // e.g. Arabic-Indic digits
   if (LETTER_OR_NUMBER.test(c)) {
     if (MATH_GREEK.test(c)) return 'Greek letter (styled)';

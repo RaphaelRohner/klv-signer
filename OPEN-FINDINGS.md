@@ -9,8 +9,9 @@ it to "Fixed" with the date; when it's accepted as it is, move it to
 
 ## Open
 
-- Low (weekly check 26 Oct 2026) — The password checker's table of shifted
-  symbols uses German/Swiss key positions for every keyboard. Effect: a
+- Low (weekly check 26 Oct 2026; wording corrected 8 Dec after the check of
+  7 Dec) — The password checker's table of shifted symbols mixes English
+  and German/Swiss key positions and uses it for every keyboard. Effect: a
   slightly wrong "neighbouring keys" score for some passwords; not a
   security gap.
 
@@ -26,12 +27,7 @@ Monday of the month). Not collected but handled at once, as before:
 anything that could make a text pass as a transaction, hide or reorder
 part of what's signed, or concerns transactions, keys or the Android side.
 
-- Low (weekly check 9 Nov 2026) — Some unusual Latin letters get no
-  warning, e.g. `ǀ` (dental click) used for "l" ("Kǀever") and small-capital
-  `ꜱ`.
-- Low (weekly check 9 Nov 2026) — Letter-like symbols are skipped by the
-  check, so a text using them shows no warning, e.g. circled `Ⓓ`
-  ("Ⓓevikins") and squared letters.
+(none at the moment – the round of 7 Dec 2026 fixed all collected points)
 
 ## Accepted
 
@@ -46,6 +42,17 @@ part of what's signed, or concerns transactions, keys or the Android side.
   services to put their name and a one-time number in the text.
 
 ## Fixed
+- 8 Dec 2026 — Monthly round of 7 Dec (Signer 0.1.7): look-alikes now get the
+  yellow warning and a "looks like" label, from one shared helper
+  (`looksLike` in signMessage.js) so warning and label can't drift apart:
+  `ǀ` `ꜱ` (9 Nov: click letters and Latin Extended-D/E/F/G now count as
+  "styled or unusual Latin"); circled and squared letters `Ⓓ` `🄳` (9 Nov);
+  `🅳` `🅓` and flag letters `🇩` (7 Dec: were labelled "symbol");
+  `⒈` `⑴` `❶` `➀` `➊` (7 Dec: were "number sign"; now 'looks like "1."' etc.);
+  superscripts and other look-alike digits `¹` `²` `፩` (7 Dec: no warning).
+  Also new: `™`, `ª`, `º` and similar Unicode short forms now get the
+  yellow warning too (their plain form is letters). ½, €, ß, ø, æ, é stay
+  plain. Test "look-alikes (weekly check 7 Dec 2026)".
 - 23 Nov 2026 — Two collected variants of the new "Show exact characters"
   view (weekly check 23 Nov; fixed before releasing 0.1.7, Raphael): real
   codes now use the brackets ⟨ ⟩, which aren't keyboard characters – an

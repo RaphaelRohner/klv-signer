@@ -79,6 +79,29 @@ package couldn't send anything out.
      PEM, PKCS#12), still only inside Expo's build tools (`@expo/cli`,
      `@expo/code-signing-certificates`). In short: anything that sits only
      under `@expo/*` build packages is finding 1.
+   - (added 8 Dec 2026, weekly check of 7 Dec) `cross-spawn` 7.0.6, rated
+     critical: [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m),
+     [GHSA-m6qr-m48x-3xhh](https://github.com/advisories/GHSA-m6qr-m48x-3xhh),
+     [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f)
+     (command injection, **Windows only**). Used by `@expo/cli`
+     (`@expo/spawn-async`, `@react-native/debugger-shell`) and by the linter
+     `eslint` – tools that start other programs on the Mac. Not in the app.
+   - (added 8 Dec 2026) `terser` 5.51.2, moderate:
+     [GHSA-6jpm-p5cq-9q44](https://github.com/advisories/GHSA-6jpm-p5cq-9q44)
+     (a source map's contents can leak into the output). It's the code
+     shrinker `metro-minify-terser` under `@expo/metro`, running on the Mac
+     while bundling. Not in the app.
+   - (added 8 Dec 2026) **`ws` 7.5.13 / 8.22.0, high:**
+     [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)
+     (a server using `ws` can be made to use up memory). The **exception to the
+     "only under `@expo/*`" rule:** besides Expo's build tools (`@expo/cli`,
+     `@expo/ws-tunnel`, `metro`), `ws` is also listed by `react-native`
+     itself and by `react-devtools-core`. It's still only used by the
+     developer tools (debugger, dev server, devtools connection): no file in
+     `react-native` loads `ws` (`grep` for `require('ws')` / `from 'ws'`
+     finds nothing, 8 Dec 2026), the app's WebSocket is React Native's own
+     native code, and the Signer opens no connections at all (no internet
+     permission). Re-check when react-native is updated.
 
    `npm audit` lists `expo`, `react-native`, `metro` and even
    `react-native-quick-crypto` as "high" only because they *depend on*
