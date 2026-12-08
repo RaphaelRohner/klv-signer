@@ -11,104 +11,108 @@ licence file are listed with the licence their package.json declares.
 
 | Package | Version | Licence |
 |---|---|---|
-| @babel/code-frame | 7.29.7 | MIT |
-| @babel/compat-data | 7.29.7 | MIT |
+| @babel/code-frame | 7.29.17 | MIT |
+| @babel/compat-data | 7.29.17 | MIT |
 | @babel/core | 7.29.7 | MIT |
-| @babel/generator | 7.29.8 | MIT |
-| @babel/helper-annotate-as-pure | 7.29.7 | MIT |
-| @babel/helper-compilation-targets | 7.29.7 | MIT |
-| @babel/helper-create-class-features-plugin | 7.29.7 | MIT |
-| @babel/helper-create-regexp-features-plugin | 7.29.7 | MIT |
+| @babel/generator | 7.29.17 | MIT |
+| @babel/helper-annotate-as-pure | 7.29.17 | MIT |
+| @babel/helper-compilation-targets | 7.29.17 | MIT |
+| @babel/helper-create-class-features-plugin | 7.29.17 | MIT |
+| @babel/helper-create-regexp-features-plugin | 7.29.17 | MIT |
 | @babel/helper-define-polyfill-provider | 0.6.8 | MIT |
-| @babel/helper-globals | 7.29.7 | MIT |
-| @babel/helper-member-expression-to-functions | 7.29.7 | MIT |
-| @babel/helper-module-imports | 7.29.7 | MIT |
-| @babel/helper-module-transforms | 7.29.7 | MIT |
-| @babel/helper-optimise-call-expression | 7.29.7 | MIT |
-| @babel/helper-plugin-utils | 7.29.7 | MIT |
-| @babel/helper-remap-async-to-generator | 7.29.7 | MIT |
-| @babel/helper-replace-supers | 7.29.7 | MIT |
-| @babel/helper-skip-transparent-expression-wrappers | 7.29.7 | MIT |
-| @babel/helper-string-parser | 7.29.7 | MIT |
-| @babel/helper-validator-identifier | 7.29.7 | MIT |
-| @babel/helper-validator-option | 7.29.7 | MIT |
-| @babel/helper-wrap-function | 7.29.7 | MIT |
+| @babel/helper-globals | 7.29.17 | MIT |
+| @babel/helper-member-expression-to-functions | 7.29.17 | MIT |
+| @babel/helper-module-imports | 7.29.17 | MIT |
+| @babel/helper-module-transforms | 7.29.17 | MIT |
+| @babel/helper-optimise-call-expression | 7.29.17 | MIT |
+| @babel/helper-plugin-utils | 7.29.17 | MIT |
+| @babel/helper-remap-async-to-generator | 7.29.17 | MIT |
+| @babel/helper-replace-supers | 7.29.17 | MIT |
+| @babel/helper-skip-transparent-expression-wrappers | 7.29.17 | MIT |
+| @babel/helper-string-parser | 7.29.17 | MIT |
+| @babel/helper-validator-identifier | 7.29.17 | MIT |
+| @babel/helper-validator-option | 7.29.17 | MIT |
+| @babel/helper-wrap-function | 7.29.17 | MIT |
 | @babel/helpers | 7.29.7 | MIT |
-| @babel/parser | 7.29.9 | MIT |
-| @babel/plugin-proposal-decorators | 7.29.7 | MIT |
-| @babel/plugin-proposal-export-default-from | 7.29.7 | MIT |
-| @babel/plugin-syntax-decorators | 7.29.7 | MIT |
+| @babel/parser | 7.29.17 | MIT |
+| @babel/plugin-proposal-decorators | 7.29.17 | MIT |
+| @babel/plugin-proposal-export-default-from | 7.29.17 | MIT |
+| @babel/plugin-syntax-decorators | 7.29.17 | MIT |
 | @babel/plugin-syntax-dynamic-import | 7.8.3 | MIT |
-| @babel/plugin-syntax-export-default-from | 7.29.7 | MIT |
-| @babel/plugin-syntax-flow | 7.29.7 | MIT |
-| @babel/plugin-syntax-jsx | 7.29.7 | MIT |
+| @babel/plugin-syntax-export-default-from | 7.29.17 | MIT |
+| @babel/plugin-syntax-flow | 7.29.17 | MIT |
+| @babel/plugin-syntax-jsx | 7.29.17 | MIT |
 | @babel/plugin-syntax-nullish-coalescing-operator | 7.8.3 | MIT |
 | @babel/plugin-syntax-optional-chaining | 7.8.3 | MIT |
-| @babel/plugin-syntax-typescript | 7.29.7 | MIT |
-| @babel/plugin-transform-async-generator-functions | 7.29.7 | MIT |
-| @babel/plugin-transform-async-to-generator | 7.29.7 | MIT |
-| @babel/plugin-transform-block-scoping | 7.29.7 | MIT |
-| @babel/plugin-transform-class-properties | 7.29.7 | MIT |
-| @babel/plugin-transform-class-static-block | 7.29.7 | MIT |
-| @babel/plugin-transform-classes | 7.29.7 | MIT |
-| @babel/plugin-transform-destructuring | 7.29.7 | MIT |
-| @babel/plugin-transform-export-namespace-from | 7.29.7 | MIT |
-| @babel/plugin-transform-flow-strip-types | 7.29.7 | MIT |
-| @babel/plugin-transform-for-of | 7.29.7 | MIT |
-| @babel/plugin-transform-logical-assignment-operators | 7.29.7 | MIT |
-| @babel/plugin-transform-modules-commonjs | 7.29.7 | MIT |
-| @babel/plugin-transform-named-capturing-groups-regex | 7.29.7 | MIT |
-| @babel/plugin-transform-nullish-coalescing-operator | 7.29.7 | MIT |
-| @babel/plugin-transform-object-rest-spread | 7.29.7 | MIT |
-| @babel/plugin-transform-optional-catch-binding | 7.29.7 | MIT |
-| @babel/plugin-transform-optional-chaining | 7.29.7 | MIT |
-| @babel/plugin-transform-parameters | 7.29.7 | MIT |
-| @babel/plugin-transform-private-methods | 7.29.7 | MIT |
-| @babel/plugin-transform-private-property-in-object | 7.29.7 | MIT |
-| @babel/plugin-transform-react-display-name | 7.29.7 | MIT |
-| @babel/plugin-transform-react-jsx | 7.29.7 | MIT |
-| @babel/plugin-transform-react-jsx-development | 7.29.7 | MIT |
-| @babel/plugin-transform-react-pure-annotations | 7.29.7 | MIT |
-| @babel/plugin-transform-runtime | 7.29.7 | MIT |
-| @babel/plugin-transform-typescript | 7.29.9 | MIT |
-| @babel/plugin-transform-unicode-regex | 7.29.7 | MIT |
-| @babel/preset-typescript | 7.29.7 | MIT |
+| @babel/plugin-syntax-typescript | 7.29.17 | MIT |
+| @babel/plugin-transform-async-generator-functions | 7.29.17 | MIT |
+| @babel/plugin-transform-async-to-generator | 7.29.17 | MIT |
+| @babel/plugin-transform-block-scoping | 7.29.17 | MIT |
+| @babel/plugin-transform-class-properties | 7.29.17 | MIT |
+| @babel/plugin-transform-class-static-block | 7.29.17 | MIT |
+| @babel/plugin-transform-classes | 7.29.17 | MIT |
+| @babel/plugin-transform-destructuring | 7.29.17 | MIT |
+| @babel/plugin-transform-export-namespace-from | 7.29.17 | MIT |
+| @babel/plugin-transform-flow-strip-types | 7.29.17 | MIT |
+| @babel/plugin-transform-for-of | 7.29.17 | MIT |
+| @babel/plugin-transform-logical-assignment-operators | 7.29.17 | MIT |
+| @babel/plugin-transform-modules-commonjs | 7.29.17 | MIT |
+| @babel/plugin-transform-named-capturing-groups-regex | 7.29.17 | MIT |
+| @babel/plugin-transform-nullish-coalescing-operator | 7.29.17 | MIT |
+| @babel/plugin-transform-object-rest-spread | 7.29.17 | MIT |
+| @babel/plugin-transform-optional-catch-binding | 7.29.17 | MIT |
+| @babel/plugin-transform-optional-chaining | 7.29.17 | MIT |
+| @babel/plugin-transform-parameters | 7.29.17 | MIT |
+| @babel/plugin-transform-private-methods | 7.29.17 | MIT |
+| @babel/plugin-transform-private-property-in-object | 7.29.17 | MIT |
+| @babel/plugin-transform-react-display-name | 7.29.17 | MIT |
+| @babel/plugin-transform-react-jsx | 7.29.17 | MIT |
+| @babel/plugin-transform-react-jsx-development | 7.29.17 | MIT |
+| @babel/plugin-transform-react-pure-annotations | 7.29.17 | MIT |
+| @babel/plugin-transform-runtime | 7.29.17 | MIT |
+| @babel/plugin-transform-typescript | 7.29.17 | MIT |
+| @babel/plugin-transform-unicode-regex | 7.29.17 | MIT |
+| @babel/preset-typescript | 7.29.17 | MIT |
 | @babel/runtime | 7.29.7 | MIT |
-| @babel/template | 7.29.7 | MIT |
-| @babel/traverse | 7.29.8 | MIT |
-| @babel/types | 7.29.8 | MIT |
+| @babel/template | 7.29.17 | MIT |
+| @babel/traverse | 7.29.17 | MIT |
+| @babel/types | 7.29.17 | MIT |
 | @craftzdog/react-native-buffer | 6.1.2 | MIT |
-| @expo/cli | 57.0.27 | MIT |
+| @expo/cli | 57.0.35 | MIT |
 | @expo/code-signing-certificates | 0.0.6 | MIT |
-| @expo/config | 57.0.9 | MIT |
-| @expo/config-plugins | 57.0.9 | MIT |
+| @expo/config | 57.0.12 | MIT |
+| @expo/config-plugins | 57.0.13 | MIT |
 | @expo/config-types | 57.0.2 | MIT |
-| @expo/devcert | 1.2.1 | MIT |
+| @expo/devcert | 1.2.2 | MIT |
 | @expo/devtools | 57.0.1 | MIT |
 | @expo/dom-webview | 57.0.1 | MIT |
-| @expo/env | 2.4.3 | MIT |
+| @expo/env | 2.4.4 | MIT |
+| @expo/env | 2.6.0 | MIT |
 | @expo/expo-modules-macros-plugin | 0.6.1 | MIT |
-| @expo/fingerprint | 0.20.13 | MIT |
-| @expo/image-utils | 0.11.5 | MIT |
-| @expo/inline-modules | 0.1.7 | MIT |
+| @expo/fingerprint | 0.20.17 | MIT |
+| @expo/image-utils | 0.11.7 | MIT |
+| @expo/inline-modules | 0.1.10 | MIT |
 | @expo/json-file | 11.0.1 | MIT |
-| @expo/local-build-cache-provider | 57.0.8 | MIT |
-| @expo/log-box | 57.0.4 | MIT |
+| @expo/json-file | 11.0.1 | MIT |
+| @expo/json-file | 11.2.1 | MIT |
+| @expo/local-build-cache-provider | 57.0.10 | MIT |
+| @expo/log-box | 57.0.5 | MIT |
 | @expo/metro | 56.0.2 | MIT |
-| @expo/metro-config | 57.0.12 | MIT |
-| @expo/metro-file-map | 57.0.3 | MIT |
-| @expo/osascript | 2.7.1 | MIT |
-| @expo/package-manager | 1.13.1 | MIT |
-| @expo/plist | 0.8.1 | MIT |
-| @expo/prebuild-config | 57.0.16 | MIT |
-| @expo/require-utils | 57.0.5 | MIT |
-| @expo/router-server | 57.0.11 | MIT |
-| @expo/schema-utils | 57.0.2 | MIT |
-| @expo/sdk-runtime-versions | 1.0.0 | MIT |
+| @expo/metro-config | 57.0.14 | MIT |
+| @expo/metro-file-map | 57.0.5 | MIT |
+| @expo/osascript | 2.8.1 | MIT |
+| @expo/package-manager | 1.14.2 | MIT |
+| @expo/plist | 0.8.2 | MIT |
+| @expo/prebuild-config | 57.0.21 | MIT |
+| @expo/require-utils | 57.0.7 | MIT |
+| @expo/router-server | 57.0.16 | MIT |
+| @expo/schema-utils | 57.0.3 | MIT |
+| @expo/sdk-runtime-versions | 1.0.1 | MIT |
 | @expo/spawn-async | 1.8.0 | MIT |
 | @expo/sudo-prompt | 9.3.2 | MIT |
-| @expo/ws-tunnel | 2.0.0 | MIT |
-| @expo/xcpretty | 4.4.5 | BSD-3-Clause |
+| @expo/ws-tunnel | 2.1.1 | MIT |
+| @expo/xcpretty | 4.4.7 | MIT |
+| @isaacs/nonrecursive-glob-match | 1.1.0 | BlueOak-1.0.0 |
 | @isaacs/ttlcache | 1.4.1 | ISC |
 | @jest/schemas | 29.6.3 | MIT |
 | @jest/types | 29.6.3 | MIT |
@@ -118,9 +122,10 @@ licence file are listed with the licence their package.json declares.
 | @jridgewell/source-map | 0.3.11 | MIT |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
 | @jridgewell/trace-mapping | 0.3.31 | MIT |
-| @klever/connect-core | 0.1.4 | MIT |
-| @klever/connect-crypto | 0.2.0 | MIT |
+| @klever/connect-core | 0.1.5 | MIT |
+| @klever/connect-crypto | 0.2.1 | MIT |
 | @klever/connect-encoding | 0.1.3 | MIT |
+| @klever/connect-encoding | 0.2.0 | MIT |
 | @noble/ciphers | 1.3.0 | MIT |
 | @noble/curves | 1.9.7 | MIT |
 | @noble/ed25519 | 2.3.0 | MIT |
@@ -151,12 +156,13 @@ licence file are listed with the licence their package.json declares.
 | @ungap/structured-clone | 1.4.0 | ISC |
 | @xmldom/xmldom | 0.8.15 | MIT |
 | @xmldom/xmldom | 0.9.12 | MIT |
+| 2g | 1.0.1 | MIT |
 | abort-controller | 3.0.0 | MIT |
-| accepts | 1.3.8 | MIT |
+| accepts | 1.3.9 | MIT |
 | accepts | 2.0.0 | MIT |
 | acorn | 8.18.0 | MIT |
 | agent-base | 7.1.4 | MIT |
-| agent-cli-detector | 0.1.7 | MIT |
+| agent-cli-detector | 0.1.8 | MIT |
 | anser | 1.4.10 | MIT |
 | ansi-escapes | 4.3.2 | MIT |
 | ansi-regex | 4.1.1 | MIT |
@@ -173,19 +179,19 @@ licence file are listed with the licence their package.json declares.
 | babel-plugin-polyfill-corejs3 | 0.13.0 | MIT |
 | babel-plugin-polyfill-regenerator | 0.6.8 | MIT |
 | babel-plugin-react-compiler | 1.0.0 | MIT |
-| babel-plugin-react-native-web | 0.21.3 | MIT |
+| babel-plugin-react-native-web | 0.21.4 | MIT |
 | babel-plugin-syntax-hermes-parser | 0.36.0 | MIT |
 | babel-plugin-transform-flow-enums | 0.0.2 | MIT |
-| babel-preset-expo | 57.0.13 | MIT |
+| babel-preset-expo | 57.0.17 | MIT |
 | balanced-match | 4.0.4 | MIT |
 | base64-js | 1.5.1 | MIT |
-| baseline-browser-mapping | 2.11.26 | Apache-2.0 |
+| baseline-browser-mapping | 2.11.43 | Apache-2.0 |
 | big-integer | 1.6.52 | Unlicense |
 | bplist-creator | 0.1.0 | MIT |
 | bplist-parser | 0.3.1 | MIT |
 | brace-expansion | 5.0.12 | MIT |
 | braces | 3.0.3 | MIT |
-| browserslist | 4.29.2 | MIT |
+| browserslist | 4.29.6 | MIT |
 | bser | 2.1.1 | Apache-2.0 |
 | buffer | 6.0.3 | MIT |
 | buffer-from | 1.1.2 | MIT |
@@ -194,7 +200,7 @@ licence file are listed with the licence their package.json declares.
 | call-bind-apply-helpers | 1.0.2 | MIT |
 | call-bound | 1.0.4 | MIT |
 | camelcase | 6.3.0 | MIT |
-| caniuse-lite | 1.0.30001813 | CC-BY-4.0 |
+| caniuse-lite | 1.0.30001832 | CC-BY-4.0 |
 | chalk | 2.4.2 | MIT |
 | chalk | 2.4.2 | MIT |
 | chalk | 4.1.2 | MIT |
@@ -221,7 +227,7 @@ licence file are listed with the licence their package.json declares.
 | connect | 3.7.0 | MIT |
 | content-type | 2.1.0 | MIT |
 | convert-source-map | 2.0.0 | MIT |
-| core-js-compat | 3.50.0 | MIT |
+| core-js-compat | 3.51.0 | MIT |
 | cross-spawn | 7.0.6 | MIT |
 | debug | 2.6.9 | MIT |
 | debug | 2.6.9 | MIT |
@@ -230,7 +236,6 @@ licence file are listed with the licence their package.json declares.
 | debug | 2.6.9 | MIT |
 | debug | 3.2.7 | MIT |
 | debug | 4.4.3 | MIT |
-| deepmerge | 4.3.1 | MIT |
 | defaults | 1.0.4 | MIT |
 | define-data-property | 1.1.4 | MIT |
 | depd | 2.0.0 | MIT |
@@ -239,7 +244,7 @@ licence file are listed with the licence their package.json declares.
 | dnssd-advertise | 1.1.6 | MIT |
 | dunder-proto | 1.0.1 | MIT |
 | ee-first | 1.1.1 | MIT |
-| electron-to-chromium | 1.5.440 | ISC |
+| electron-to-chromium | 1.5.502 | ISC |
 | emoji-regex | 8.0.0 | MIT |
 | encodeurl | 1.0.2 | MIT |
 | encodeurl | 2.0.0 | MIT |
@@ -256,18 +261,18 @@ licence file are listed with the licence their package.json declares.
 | etag | 1.8.1 | MIT |
 | event-target-shim | 5.0.1 | MIT |
 | events | 3.3.0 | MIT |
-| expo | 57.0.26 | MIT |
-| expo-asset | 57.0.18 | MIT |
-| expo-build-properties | 57.0.22 | MIT |
-| expo-constants | 57.0.20 | MIT |
-| expo-crypto | 57.0.3 | MIT |
+| expo | 57.0.34 | MIT |
+| expo-asset | 57.0.22 | MIT |
+| expo-build-properties | 57.0.24 | MIT |
+| expo-constants | 57.0.25 | MIT |
+| expo-crypto | 57.0.4 | MIT |
 | expo-file-system | 57.0.7 | MIT |
 | expo-font | 57.0.4 | MIT |
 | expo-keep-awake | 57.0.2 | MIT |
-| expo-modules-autolinking | 57.0.13 | MIT |
-| expo-modules-core | 57.0.20 | MIT |
-| expo-modules-jsi | 57.1.1 | MIT |
-| expo-screen-capture | 57.0.3 | MIT |
+| expo-modules-autolinking | 57.0.18 | MIT |
+| expo-modules-core | 57.0.26 | MIT |
+| expo-modules-jsi | 57.1.3 | MIT |
+| expo-screen-capture | 57.0.4 | MIT |
 | expo-secure-store | 57.0.4 | MIT |
 | expo-server | 57.0.3 | MIT |
 | expo-status-bar | 57.0.1 | MIT |
@@ -275,7 +280,7 @@ licence file are listed with the licence their package.json declares.
 | fb-dotslash | 0.5.8 | (MIT OR Apache-2.0) |
 | fb-watchman | 2.0.2 | Apache-2.0 |
 | fdir | 6.5.0 | MIT |
-| fetch-nodeshim | 0.4.10 | MIT |
+| fetch-nodeshim | 0.4.11 | MIT |
 | fill-range | 7.1.1 | MIT |
 | finalhandler | 1.1.2 | MIT |
 | flow-enums-runtime | 0.0.6 | MIT |
@@ -289,7 +294,7 @@ licence file are listed with the licence their package.json declares.
 | get-intrinsic | 1.3.0 | MIT |
 | get-proto | 1.0.1 | MIT |
 | getenv | 2.0.0 | MIT |
-| glob | 13.0.6 | BlueOak-1.0.0 |
+| glob | 14.0.8 | BlueOak-1.0.0 |
 | gopd | 1.2.0 | MIT |
 | graceful-fs | 4.2.11 | ISC |
 | has-flag | 3.0.0 | MIT |
@@ -317,7 +322,7 @@ licence file are listed with the licence their package.json declares.
 | invariant | 2.2.4 | MIT |
 | is-arguments | 1.2.0 | MIT |
 | is-callable | 1.2.7 | MIT |
-| is-core-module | 2.17.0 | MIT |
+| is-core-module | 2.18.0 | MIT |
 | is-docker | 2.2.1 | MIT |
 | is-fullwidth-code-point | 3.0.0 | MIT |
 | is-generator-function | 1.1.2 | MIT |
@@ -347,7 +352,7 @@ licence file are listed with the licence their package.json declares.
 | log-symbols | 2.2.0 | MIT |
 | loose-envify | 1.4.0 | MIT |
 | lru-cache | 10.4.3 | ISC |
-| lru-cache | 11.5.3 | BlueOak-1.0.0 |
+| lru-cache | 11.5.4 | BlueOak-1.0.0 |
 | lru-cache | 5.1.1 | ISC |
 | makeerror | 1.0.12 | BSD-3-Clause |
 | marky | 1.3.0 | Apache-2.0 |
@@ -376,6 +381,7 @@ licence file are listed with the licence their package.json declares.
 | mime-types | 3.0.2 | MIT |
 | mimic-fn | 1.2.0 | MIT |
 | minimatch | 10.2.6 | BlueOak-1.0.0 |
+| minimatch | 11.0.11 | BlueOak-1.0.0 |
 | minipass | 7.1.3 | BlueOak-1.0.0 |
 | mkdirp | 1.0.4 | MIT |
 | ms | 2.0.0 | MIT |
@@ -384,14 +390,14 @@ licence file are listed with the licence their package.json declares.
 | ms | 2.0.0 | MIT |
 | ms | 2.0.0 | MIT |
 | ms | 2.1.3 | MIT |
-| multitars | 1.0.2 | MIT |
-| nanoid | 3.3.19 | MIT |
-| negotiator | 0.6.3 | MIT |
-| negotiator | 0.6.4 | MIT |
+| multitars | 1.0.3 | MIT |
+| nanoid | 3.3.20 | MIT |
+| negotiator | 0.6.5 | MIT |
+| negotiator | 0.6.5 | MIT |
 | negotiator | 1.1.0 | MIT |
-| node-forge | 1.4.0 | (BSD-3-Clause OR GPL-2.0) |
+| node-forge | 1.4.4 | (BSD-3-Clause OR GPL-2.0) |
 | node-int64 | 0.4.0 | MIT |
-| node-releases | 2.0.57 | MIT |
+| node-releases | 2.0.67 | MIT |
 | npm-package-arg | 11.0.3 | ISC |
 | nullthrows | 1.1.1 | MIT |
 | ob1 | 0.84.5 | MIT |
@@ -405,7 +411,7 @@ licence file are listed with the licence their package.json declares.
 | parseurl | 1.3.3 | MIT |
 | path-key | 3.1.1 | MIT |
 | path-parse | 1.0.7 | MIT |
-| path-scurry | 2.0.2 | BlueOak-1.0.0 |
+| path-scurry | 3.0.3 | BlueOak-1.0.0 |
 | picocolors | 1.1.1 | ISC |
 | picomatch | 2.3.2 | MIT |
 | picomatch | 4.0.7 | MIT |
@@ -413,7 +419,7 @@ licence file are listed with the licence their package.json declares.
 | plist | 3.1.1 | MIT |
 | pngjs | 3.4.0 | MIT |
 | possible-typed-array-names | 1.1.0 | MIT |
-| postcss | 8.5.28 | MIT |
+| postcss | 8.5.34 | MIT |
 | pretty-format | 29.7.0 | MIT |
 | proc-log | 4.2.0 | ISC |
 | process | 0.11.10 | MIT |
@@ -432,14 +438,14 @@ licence file are listed with the licence their package.json declares.
 | react-native-safe-area-context | 5.7.0 | MIT |
 | react-refresh | 0.14.2 | MIT |
 | readable-stream | 4.7.0 | MIT |
-| regenerate | 1.4.2 | MIT |
+| regenerate | 1.5.0 | MIT |
 | regenerate-unicode-properties | 10.3.0 | MIT |
 | regenerator-runtime | 0.13.11 | MIT |
-| regexpu-core | 6.5.2 | MIT |
+| regexpu-core | 6.5.5 | MIT |
 | regjsgen | 0.8.0 | MIT |
-| regjsparser | 0.13.3 | BSD-2-Clause |
+| regjsparser | 1.0.1 | BSD-2-Clause |
 | require-directory | 2.1.1 | MIT |
-| resolve | 1.22.12 | MIT |
+| resolve | 1.22.14 | MIT |
 | resolve-from | 5.0.0 | MIT |
 | resolve-workspace-root | 2.0.1 | MIT |
 | restore-cursor | 2.0.0 | MIT |
@@ -450,10 +456,10 @@ licence file are listed with the licence their package.json declares.
 | scheduler | 0.27.0 | MIT |
 | semver | 6.3.1 | ISC |
 | semver | 6.3.1 | ISC |
-| semver | 6.3.1 | ISC |
-| semver | 6.3.1 | ISC |
-| semver | 6.3.1 | ISC |
-| semver | 6.3.1 | ISC |
+| semver | 6.3.2 | ISC |
+| semver | 6.3.2 | ISC |
+| semver | 6.3.2 | ISC |
+| semver | 6.3.2 | ISC |
 | semver | 7.8.5 | ISC |
 | send | 0.19.2 | MIT |
 | serialize-error | 2.1.0 | MIT |
@@ -469,7 +475,7 @@ licence file are listed with the licence their package.json declares.
 | slugify | 1.6.9 | MIT |
 | source-map | 0.5.7 | BSD-3-Clause |
 | source-map | 0.6.1 | BSD-3-Clause |
-| source-map-js | 1.2.1 | BSD-3-Clause |
+| source-map-js | 1.3.0 | BSD-3-Clause |
 | source-map-support | 0.5.21 | MIT |
 | stackframe | 1.3.4 | MIT |
 | stacktrace-parser | 0.1.11 | MIT |
@@ -505,10 +511,9 @@ licence file are listed with the licence their package.json declares.
 | unicode-match-property-value-ecmascript | 2.2.1 | MIT |
 | unicode-property-aliases-ecmascript | 2.2.0 | MIT |
 | unpipe | 1.0.0 | MIT |
-| update-browserslist-db | 1.3.3 | MIT |
+| update-browserslist-db | 1.4.0 | MIT |
 | util | 0.12.5 | MIT |
 | utils-merge | 1.0.1 | MIT |
-| uuid | 7.0.3 | MIT |
 | validate-npm-package-name | 5.0.1 | ISC |
 | vary | 1.1.2 | MIT |
 | vlq | 1.0.1 | MIT |
@@ -520,8 +525,8 @@ licence file are listed with the licence their package.json declares.
 | which-typed-array | 1.1.24 | MIT |
 | wrap-ansi | 7.0.0 | MIT |
 | ws | 7.5.13 | MIT |
-| ws | 8.22.0 | MIT |
-| xcode | 3.0.1 | Apache-2.0 |
+| ws | 8.23.1 | MIT |
+| xcode | 4.0.0 | Apache-2.0 |
 | xml2js | 0.6.0 | MIT |
 | xmlbuilder | 11.0.1 | MIT |
 | xmlbuilder | 15.1.1 | MIT |
@@ -530,12 +535,11 @@ licence file are listed with the licence their package.json declares.
 | yaml | 2.9.1 | ISC |
 | yargs | 17.7.3 | MIT |
 | yargs-parser | 21.1.1 | ISC |
-| zod | 3.25.76 | MIT |
 | OpenSSL (via io.github.ronickg:openssl-static) | 3.6.2-2 | Apache-2.0 |
 
 ---
 
-## @babel/code-frame 7.29.7 (MIT)
+## @babel/code-frame 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -562,7 +566,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/compat-data 7.29.7 (MIT)
+## @babel/compat-data 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -616,7 +620,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/generator 7.29.8 (MIT)
+## @babel/generator 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -643,7 +647,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-annotate-as-pure 7.29.7 (MIT)
+## @babel/helper-annotate-as-pure 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -670,7 +674,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-compilation-targets 7.29.7 (MIT)
+## @babel/helper-compilation-targets 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -697,7 +701,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-create-class-features-plugin 7.29.7 (MIT)
+## @babel/helper-create-class-features-plugin 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -724,7 +728,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-create-regexp-features-plugin 7.29.7 (MIT)
+## @babel/helper-create-regexp-features-plugin 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -778,7 +782,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-globals 7.29.7 (MIT)
+## @babel/helper-globals 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -805,7 +809,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-member-expression-to-functions 7.29.7 (MIT)
+## @babel/helper-member-expression-to-functions 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -832,7 +836,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-module-imports 7.29.7 (MIT)
+## @babel/helper-module-imports 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -859,7 +863,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-module-transforms 7.29.7 (MIT)
+## @babel/helper-module-transforms 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -886,7 +890,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-optimise-call-expression 7.29.7 (MIT)
+## @babel/helper-optimise-call-expression 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -913,7 +917,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-plugin-utils 7.29.7 (MIT)
+## @babel/helper-plugin-utils 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -940,7 +944,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-remap-async-to-generator 7.29.7 (MIT)
+## @babel/helper-remap-async-to-generator 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -967,7 +971,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-replace-supers 7.29.7 (MIT)
+## @babel/helper-replace-supers 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -994,7 +998,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-skip-transparent-expression-wrappers 7.29.7 (MIT)
+## @babel/helper-skip-transparent-expression-wrappers 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1021,7 +1025,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-string-parser 7.29.7 (MIT)
+## @babel/helper-string-parser 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1048,7 +1052,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-validator-identifier 7.29.7 (MIT)
+## @babel/helper-validator-identifier 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1075,7 +1079,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-validator-option 7.29.7 (MIT)
+## @babel/helper-validator-option 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1102,7 +1106,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/helper-wrap-function 7.29.7 (MIT)
+## @babel/helper-wrap-function 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1157,7 +1161,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/parser 7.29.9 (MIT)
+## @babel/parser 7.29.17 (MIT)
 
 ```text
 Copyright (C) 2012-2014 by various contributors (see AUTHORS)
@@ -1181,7 +1185,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @babel/plugin-proposal-decorators 7.29.7 (MIT)
+## @babel/plugin-proposal-decorators 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1208,7 +1212,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-proposal-export-default-from 7.29.7 (MIT)
+## @babel/plugin-proposal-export-default-from 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1235,7 +1239,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-syntax-decorators 7.29.7 (MIT)
+## @babel/plugin-syntax-decorators 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1289,7 +1293,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-syntax-export-default-from 7.29.7 (MIT)
+## @babel/plugin-syntax-export-default-from 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1316,7 +1320,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-syntax-flow 7.29.7 (MIT)
+## @babel/plugin-syntax-flow 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1343,7 +1347,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-syntax-jsx 7.29.7 (MIT)
+## @babel/plugin-syntax-jsx 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1424,7 +1428,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-syntax-typescript 7.29.7 (MIT)
+## @babel/plugin-syntax-typescript 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1451,7 +1455,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-async-generator-functions 7.29.7 (MIT)
+## @babel/plugin-transform-async-generator-functions 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1478,7 +1482,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-async-to-generator 7.29.7 (MIT)
+## @babel/plugin-transform-async-to-generator 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1505,7 +1509,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-block-scoping 7.29.7 (MIT)
+## @babel/plugin-transform-block-scoping 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1532,7 +1536,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-class-properties 7.29.7 (MIT)
+## @babel/plugin-transform-class-properties 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1559,7 +1563,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-class-static-block 7.29.7 (MIT)
+## @babel/plugin-transform-class-static-block 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1586,7 +1590,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-classes 7.29.7 (MIT)
+## @babel/plugin-transform-classes 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1613,7 +1617,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-destructuring 7.29.7 (MIT)
+## @babel/plugin-transform-destructuring 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1640,7 +1644,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-export-namespace-from 7.29.7 (MIT)
+## @babel/plugin-transform-export-namespace-from 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1667,7 +1671,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-flow-strip-types 7.29.7 (MIT)
+## @babel/plugin-transform-flow-strip-types 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1694,7 +1698,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-for-of 7.29.7 (MIT)
+## @babel/plugin-transform-for-of 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1721,7 +1725,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-logical-assignment-operators 7.29.7 (MIT)
+## @babel/plugin-transform-logical-assignment-operators 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1748,7 +1752,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-modules-commonjs 7.29.7 (MIT)
+## @babel/plugin-transform-modules-commonjs 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1775,7 +1779,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-named-capturing-groups-regex 7.29.7 (MIT)
+## @babel/plugin-transform-named-capturing-groups-regex 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1802,7 +1806,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-nullish-coalescing-operator 7.29.7 (MIT)
+## @babel/plugin-transform-nullish-coalescing-operator 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1829,7 +1833,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-object-rest-spread 7.29.7 (MIT)
+## @babel/plugin-transform-object-rest-spread 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1856,7 +1860,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-optional-catch-binding 7.29.7 (MIT)
+## @babel/plugin-transform-optional-catch-binding 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1883,7 +1887,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-optional-chaining 7.29.7 (MIT)
+## @babel/plugin-transform-optional-chaining 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1910,7 +1914,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-parameters 7.29.7 (MIT)
+## @babel/plugin-transform-parameters 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1937,7 +1941,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-private-methods 7.29.7 (MIT)
+## @babel/plugin-transform-private-methods 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1964,7 +1968,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-private-property-in-object 7.29.7 (MIT)
+## @babel/plugin-transform-private-property-in-object 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -1991,7 +1995,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-react-display-name 7.29.7 (MIT)
+## @babel/plugin-transform-react-display-name 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2018,7 +2022,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-react-jsx 7.29.7 (MIT)
+## @babel/plugin-transform-react-jsx 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2045,7 +2049,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-react-jsx-development 7.29.7 (MIT)
+## @babel/plugin-transform-react-jsx-development 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2072,7 +2076,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-react-pure-annotations 7.29.7 (MIT)
+## @babel/plugin-transform-react-pure-annotations 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2099,7 +2103,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-runtime 7.29.7 (MIT)
+## @babel/plugin-transform-runtime 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2126,7 +2130,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-typescript 7.29.9 (MIT)
+## @babel/plugin-transform-typescript 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2153,7 +2157,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/plugin-transform-unicode-regex 7.29.7 (MIT)
+## @babel/plugin-transform-unicode-regex 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2180,7 +2184,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/preset-typescript 7.29.7 (MIT)
+## @babel/preset-typescript 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2234,7 +2238,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/template 7.29.7 (MIT)
+## @babel/template 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2261,7 +2265,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/traverse 7.29.8 (MIT)
+## @babel/traverse 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2288,7 +2292,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## @babel/types 7.29.8 (MIT)
+## @babel/types 7.29.17 (MIT)
 
 ```text
 MIT License
@@ -2365,7 +2369,7 @@ IN THE SOFTWARE.
 See https://github.com/nodejs/node/blob/main/LICENSE for more information.
 ```
 
-## @expo/cli 57.0.27 (MIT)
+## @expo/cli 57.0.35 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2417,7 +2421,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/config 57.0.9 (MIT)
+## @expo/config 57.0.12 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2443,7 +2447,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/config-plugins 57.0.9 (MIT)
+## @expo/config-plugins 57.0.13 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2495,9 +2499,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/devcert 1.2.1 (MIT)
+## @expo/devcert 1.2.2 (MIT)
 
-_No licence file shipped in the package; its package.json declares "MIT"._
+```text
+The MIT License (MIT)
+
+Copyright (c) 2017 Dave Wasmer
+Copyright (c) 2021-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ## @expo/devtools 57.0.1 (MIT)
 
@@ -2551,7 +2578,33 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/env 2.4.3 (MIT)
+## @expo/env 2.4.4 (MIT)
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2023-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @expo/env 2.6.0 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2603,7 +2656,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/fingerprint 0.20.13 (MIT)
+## @expo/fingerprint 0.20.17 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2629,7 +2682,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/image-utils 0.11.5 (MIT)
+## @expo/image-utils 0.11.7 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2655,7 +2708,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/inline-modules 0.1.7 (MIT)
+## @expo/inline-modules 0.1.10 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2707,7 +2760,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/local-build-cache-provider 57.0.8 (MIT)
+## @expo/json-file 11.0.1 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2733,7 +2786,59 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/log-box 57.0.4 (MIT)
+## @expo/json-file 11.2.1 (MIT)
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @expo/local-build-cache-provider 57.0.10 (MIT)
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @expo/log-box 57.0.5 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2786,7 +2891,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/metro-config 57.0.12 (MIT)
+## @expo/metro-config 57.0.14 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2812,7 +2917,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/metro-file-map 57.0.3 (MIT)
+## @expo/metro-file-map 57.0.5 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2838,7 +2943,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/osascript 2.7.1 (MIT)
+## @expo/osascript 2.8.1 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2864,7 +2969,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/package-manager 1.13.1 (MIT)
+## @expo/package-manager 1.14.2 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2890,7 +2995,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/plist 0.8.1 (MIT)
+## @expo/plist 0.8.2 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2916,7 +3021,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/prebuild-config 57.0.16 (MIT)
+## @expo/prebuild-config 57.0.21 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2942,7 +3047,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/require-utils 57.0.5 (MIT)
+## @expo/require-utils 57.0.7 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2968,7 +3073,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/router-server 57.0.11 (MIT)
+## @expo/router-server 57.0.16 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -2994,7 +3099,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/schema-utils 57.0.2 (MIT)
+## @expo/schema-utils 57.0.3 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -3020,9 +3125,31 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/sdk-runtime-versions 1.0.0 (MIT)
+## @expo/sdk-runtime-versions 1.0.1 (MIT)
 
-_No licence file shipped in the package; its package.json declares "MIT"._
+```text
+The MIT License (MIT)
+
+Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ## @expo/spawn-async 1.8.0 (MIT)
 
@@ -3076,13 +3203,118 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @expo/ws-tunnel 2.0.0 (MIT)
+## @expo/ws-tunnel 2.1.1 (MIT)
 
-_No licence file shipped in the package; its package.json declares "MIT"._
+```text
+The MIT License (MIT)
 
-## @expo/xcpretty 4.4.5 (BSD-3-Clause)
+Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)
 
-_No licence file shipped in the package; its package.json declares "BSD-3-Clause"._
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @expo/xcpretty 4.4.7 (MIT)
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2013-2016 Marin Usalj
+Copyright (c) 2021-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @isaacs/nonrecursive-glob-match 1.1.0 (BlueOak-1.0.0)
+
+```text
+# Blue Oak Model License
+
+Version 1.0.0
+
+## Purpose
+
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules.  The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice.  If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+***As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim.***
+```
 
 ## @isaacs/ttlcache 1.4.1 (ISC)
 
@@ -3300,7 +3532,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @klever/connect-core 0.1.4 (MIT)
+## @klever/connect-core 0.1.5 (MIT)
 
 ```text
 MIT License
@@ -3326,7 +3558,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @klever/connect-crypto 0.2.0 (MIT)
+## @klever/connect-crypto 0.2.1 (MIT)
 
 ```text
 MIT License
@@ -3353,6 +3585,32 @@ SOFTWARE.
 ```
 
 ## @klever/connect-encoding 0.1.3 (MIT)
+
+```text
+MIT License
+
+Copyright (c) 2024 Klever
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## @klever/connect-encoding 0.2.0 (MIT)
 
 ```text
 MIT License
@@ -3887,6 +4145,33 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
+## 2g 1.0.1 (MIT)
+
+```text
+MIT License
+
+Copyright (c) Phil Pluckthun,
+Copyright (c) 650 Industries, Inc. (aka Expo),
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## abort-controller 3.0.0 (MIT)
 
 ```text
@@ -3913,7 +4198,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## accepts 1.3.8 (MIT)
+## accepts 1.3.9 (MIT)
 
 ```text
 (The MIT License)
@@ -4022,7 +4307,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## agent-cli-detector 0.1.7 (MIT)
+## agent-cli-detector 0.1.8 (MIT)
 
 ```text
 MIT License
@@ -4592,7 +4877,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 _No licence file shipped in the package; its package.json declares "MIT"._
 
-## babel-plugin-react-native-web 0.21.3 (MIT)
+## babel-plugin-react-native-web 0.21.4 (MIT)
 
 ```text
 MIT License
@@ -4670,7 +4955,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## babel-preset-expo 57.0.13 (MIT)
+## babel-preset-expo 57.0.17 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -4750,7 +5035,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## baseline-browser-mapping 2.11.26 (Apache-2.0)
+## baseline-browser-mapping 2.11.43 (Apache-2.0)
 
 ```text
 Apache License
@@ -5066,7 +5351,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## browserslist 4.29.2 (MIT)
+## browserslist 4.29.6 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -5267,7 +5552,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## caniuse-lite 1.0.30001813 (CC-BY-4.0)
+## caniuse-lite 1.0.30001832 (CC-BY-4.0)
 
 ```text
 Attribution 4.0 International
@@ -6618,7 +6903,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## core-js-compat 3.50.0 (MIT)
+## core-js-compat 3.51.0 (MIT)
 
 ```text
 Copyright (c) 2013–2025 Denis Pushkarev (zloirock.ru)
@@ -6829,32 +7114,6 @@ LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE A
 IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
 WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
-
-## deepmerge 4.3.1 (MIT)
-
-```text
-The MIT License (MIT)
-
-Copyright (c) 2012 James Halliday, Josh Duff, and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
 ```
 
 ## defaults 1.0.4 (MIT)
@@ -7249,7 +7508,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## electron-to-chromium 1.5.440 (ISC)
+## electron-to-chromium 1.5.502 (ISC)
 
 ```text
 Copyright 2018 Kilian Valkhof
@@ -7656,7 +7915,7 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
 USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## expo 57.0.26 (MIT)
+## expo 57.0.34 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7682,7 +7941,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-asset 57.0.18 (MIT)
+## expo-asset 57.0.22 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7708,7 +7967,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-build-properties 57.0.22 (MIT)
+## expo-build-properties 57.0.24 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7734,7 +7993,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-constants 57.0.20 (MIT)
+## expo-constants 57.0.25 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7760,7 +8019,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-crypto 57.0.3 (MIT)
+## expo-crypto 57.0.4 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7864,7 +8123,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-modules-autolinking 57.0.13 (MIT)
+## expo-modules-autolinking 57.0.18 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7890,7 +8149,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-modules-core 57.0.20 (MIT)
+## expo-modules-core 57.0.26 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7916,7 +8175,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-modules-jsi 57.1.1 (MIT)
+## expo-modules-jsi 57.1.3 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -7942,7 +8201,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## expo-screen-capture 57.0.3 (MIT)
+## expo-screen-capture 57.0.4 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -8272,7 +8531,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## fetch-nodeshim 0.4.10 (MIT)
+## fetch-nodeshim 0.4.11 (MIT)
 
 ```text
 MIT License
@@ -8597,7 +8856,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## glob 13.0.6 (BlueOak-1.0.0)
+## glob 14.0.8 (BlueOak-1.0.0)
 
 ```text
 All packages under `src/` are licensed according to the terms in
@@ -9280,7 +9539,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## is-core-module 2.17.0 (MIT)
+## is-core-module 2.18.0 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -10892,7 +11151,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## lru-cache 11.5.3 (BlueOak-1.0.0)
+## lru-cache 11.5.4 (BlueOak-1.0.0)
 
 ```text
 # Blue Oak Model License
@@ -11590,6 +11849,66 @@ will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim._**
 ```
 
+## minimatch 11.0.11 (BlueOak-1.0.0)
+
+```text
+# Blue Oak Model License
+
+Version 1.0.0
+
+## Purpose
+
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules. The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice. If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+**_As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim._**
+```
+
 ## minipass 7.1.3 (BlueOak-1.0.0)
 
 ```text
@@ -11832,7 +12151,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## multitars 1.0.2 (MIT)
+## multitars 1.0.3 (MIT)
 
 ```text
 MIT License
@@ -11859,7 +12178,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## nanoid 3.3.19 (MIT)
+## nanoid 3.3.20 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -11884,7 +12203,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## negotiator 0.6.3 (MIT)
+## negotiator 0.6.5 (MIT)
 
 ```text
 (The MIT License)
@@ -11913,7 +12232,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## negotiator 0.6.4 (MIT)
+## negotiator 0.6.5 (MIT)
 
 ```text
 (The MIT License)
@@ -11971,7 +12290,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## node-forge 1.4.0 ((BSD-3-Clause OR GPL-2.0))
+## node-forge 1.4.4 ((BSD-3-Clause OR GPL-2.0))
 
 ```text
 You may use the Forge project under the terms of either the BSD License or the
@@ -12330,7 +12649,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## node-releases 2.0.57 (MIT)
+## node-releases 2.0.67 (MIT)
 
 ```text
 The MIT License
@@ -12612,7 +12931,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## path-scurry 2.0.2 (BlueOak-1.0.0)
+## path-scurry 3.0.3 (BlueOak-1.0.0)
 
 ```text
 # Blue Oak Model License
@@ -12850,7 +13169,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## postcss 8.5.28 (MIT)
+## postcss 8.5.34 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -13276,7 +13595,7 @@ IN THE SOFTWARE.
 """
 ```
 
-## regenerate 1.4.2 (MIT)
+## regenerate 1.5.0 (MIT)
 
 ```text
 Copyright Mathias Bynens <https://mathiasbynens.be/>
@@ -13352,7 +13671,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## regexpu-core 6.5.2 (MIT)
+## regexpu-core 6.5.5 (MIT)
 
 ```text
 Copyright Mathias Bynens <https://mathiasbynens.be/>
@@ -13404,7 +13723,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## regjsparser 0.13.3 (BSD-2-Clause)
+## regjsparser 1.0.1 (BSD-2-Clause)
 
 ```text
 Copyright (c) Julian Viereck and Contributors, All Rights Reserved.
@@ -13457,7 +13776,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## resolve 1.22.12 (MIT)
+## resolve 1.22.14 (MIT)
 
 ```text
 MIT License
@@ -13753,7 +14072,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## semver 6.3.1 (ISC)
+## semver 6.3.2 (ISC)
 
 ```text
 The ISC License
@@ -13773,7 +14092,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## semver 6.3.1 (ISC)
+## semver 6.3.2 (ISC)
 
 ```text
 The ISC License
@@ -13793,7 +14112,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## semver 6.3.1 (ISC)
+## semver 6.3.2 (ISC)
 
 ```text
 The ISC License
@@ -13813,7 +14132,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-## semver 6.3.1 (ISC)
+## semver 6.3.2 (ISC)
 
 ```text
 The ISC License
@@ -14200,7 +14519,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## source-map-js 1.2.1 (BSD-3-Clause)
+## source-map-js 1.3.0 (BSD-3-Clause)
 
 ```text
 Copyright (c) 2009-2011, Mozilla Foundation and contributors
@@ -15036,7 +15355,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## update-browserslist-db 1.3.3 (MIT)
+## update-browserslist-db 1.4.0 (MIT)
 
 ```text
 The MIT License (MIT)
@@ -15107,32 +15426,6 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
-
-## uuid 7.0.3 (MIT)
-
-```text
-The MIT License (MIT)
-
-Copyright (c) 2010-2016 Robert Kieffer and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 ```
 
 ## validate-npm-package-name 5.0.1 (ISC)
@@ -15376,7 +15669,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## ws 8.22.0 (MIT)
+## ws 8.23.1 (MIT)
 
 ```text
 Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
@@ -15401,7 +15694,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## xcode 3.0.1 (Apache-2.0)
+## xcode 4.0.0 (Apache-2.0)
 
 ```text
 Apache License
@@ -15782,32 +16075,6 @@ LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES
 OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
 WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-```
-
-## zod 3.25.76 (MIT)
-
-```text
-MIT License
-
-Copyright (c) 2025 Colin McDonnell
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 ```
 
 ## OpenSSL (via io.github.ronickg:openssl-static) 3.6.2-2 (Apache-2.0)

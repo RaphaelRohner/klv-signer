@@ -12,8 +12,8 @@ toolkit it's built with), and a short list of crypto libraries. All packages
 come from the official npm registry and are locked to exact versions with
 integrity hashes (`package-lock.json`), so a build can't silently pick up a
 changed package. `npm audit` finds **no problems in anything that goes into
-the app.** It does list 14 findings (1 "critical", 5 "high", 8 "moderate",
-`npm audit --omit=dev`, re-checked 8 Dec 2026), but they all come from
+the app.** It does list 6 findings (1 "critical", 1 "high", 4 "moderate",
+`npm audit --omit=dev`, re-checked 8 Dec 2026 after updating to Expo 57.0.34), but they all come from
 advisories in the tools that build and debug the app on the Mac (mostly
 Expo's command-line tool `@expo/cli` and the bundler Metro), which never end
 up in the app (see finding 1; the "critical" one only affects Windows). And since the Signer has no internet permission, even a harmful
@@ -31,8 +31,8 @@ package couldn't send anything out.
 
 | Package | Version | What it does in the Signer | Who makes it | Pinned |
 | --- | --- | --- | --- | --- |
-| `@klever/connect-crypto` | 0.2.0 | Recovery words → wallet key (Klever's own recipe); Ed25519 signing | Klever | exact |
-| `@klever/connect-encoding` / `-core` | 0.1.3 / 0.1.4 | Pulled in by connect-crypto (address format). Not used directly: its transfer reader has a bug, so the Signer uses its own reader | Klever | exact |
+| `@klever/connect-crypto` | 0.2.1 | Recovery words → wallet key (Klever's own recipe); Ed25519 signing. 0.2.1 (8 Dec 2026): security fix (a PEM key file's error message could print the key; the Signer never loads PEM files). Brings its own `connect-encoding` 0.2.0 / `connect-core` 0.1.5 (address format) | Klever | exact |
+| `@klever/connect-encoding` / `-core` | 0.1.3 / 0.1.4 (connect-crypto's own copy: 0.2.0 / 0.1.5) | Address format. Not used for transfers: 0.1.3's transfer reader has a bug, so the Signer uses its own reader | Klever | exact |
 | `@noble/hashes` | 1.8.0 | scrypt (backup engine), blake2b (transaction fingerprint), SHA | Paul Miller (noble, independently audited) | exact |
 | `@noble/ciphers` | 1.3.0 | AES-256-GCM, the vault's scrambling | Paul Miller (noble, audited) | exact |
 | `@noble/ed25519`, `@noble/curves`, `@scure/bip32` | 2.3.0 / 1.9.7 / 1.7.0 | Used inside connect-crypto (signatures, key derivation) | Paul Miller (audited) | locked |
@@ -42,8 +42,8 @@ package couldn't send anything out.
 | ↳ OpenSSL (`io.github.ronickg:openssl-static`) | 3.6.2-2 | The native crypto code inside quick-crypto (Android library from Maven) | community build of OpenSSL | fixed in quick-crypto's build file |
 | `react-native-nitro-modules`, `react-native-quick-base64` | 0.37.1 / 3.0.1 | Required helpers of quick-crypto | Marc Rousavy / Takuya Matsuyama | exact |
 | `expo-secure-store` | 57.0.4 | Saving the vault in Android's Keystore; fingerprint/face copy | Expo | locked |
-| `expo-crypto` | 57.0.3 | The phone's secure random numbers (new wallets, salts) | Expo | locked |
-| `expo-screen-capture` | 57.0.3 | Blocking screenshots on sensitive screens | Expo | locked |
+| `expo-crypto` | 57.0.4 | The phone's secure random numbers (new wallets, salts) | Expo | locked |
+| `expo-screen-capture` | 57.0.4 | Blocking screenshots on sensitive screens | Expo | locked |
 | `qrcode-generator` | 2.0.4 | Draws your address as a QR code (Receive screen). Added 1 Oct 2026: MIT, no dependencies, no install scripts, no network code; only ever sees the public address | Kazuhiko Arase | exact |
 
 "exact" = the version is written exactly in `package.json`; "locked" = fixed by
@@ -52,7 +52,15 @@ package couldn't send anything out.
 ## Findings
 
 1. **`npm audit --omit=dev` (re-checked 8 Dec 2026): 1 critical, 5 high,
-   8 moderate, none in the app itself** (6 Oct 2026: 0 / 18 / 7). The
+   8 moderate, none in the app itself** (6 Oct 2026: 0 / 18 / 7). **After
+   the update to Expo 57.0.34 the same day: 6 (1 critical, 1 high, 4
+   moderate): `cross-spawn`, `ws`, `terser`, `minimatch`, plus `expo` and
+   `@expo/fingerprint` as their containers; node-forge, zod, glob, uuid,
+   deepmerge and source-map-js no longer show.** The update also brought in
+   `2g` 1.0.1 (an event-log helper by an Expo developer, needed by
+   `@expo/ws-tunnel`, MIT, no install script) and
+   `@isaacs/nonrecursive-glob-match` (by glob's author, under `minimatch`):
+   both only in `@expo/cli` on the Mac. The list below is the history. The
    packages named: `cross-spawn`, `ws`, `zod`, `node-forge`, `source-map-js`,
    `terser`, `glob`, `minimatch`, `uuid`/`xcode`, plus `expo`, `@expo/cli`,
    `@expo/config-plugins` and `@expo/fingerprint`, which are only listed
