@@ -42,6 +42,14 @@ part of what's signed, or concerns transactions, keys or the Android side.
   services to put their name and a one-time number in the text.
 
 ## Fixed
+- 8 Dec 2026 — Extra check of 8 Dec (3 Low, collected; fixed at once in 0.1.7):
+  (1) ⓿, ⓫–⓴, 🄋, 🄌 got no warning – every Unicode character named a
+  circled/squared/negative/dingbat digit, number or letter was then checked
+  against looksLike, and the 34 still missing were added (also ⓵–⓾, ㉈–㉏,
+  🆊, 🆥, and ⱻ via Latin Extended-C); (2) a test now checks the ™ ª º
+  warning; (3) ß, ø, æ … are labelled "Latin letter beyond A–Z" instead of
+  the worrying "unusual Latin letter", which stays for the blocks the warning
+  flags (ǀ, ꜱ …). Test "look-alikes, completed (extra check 8 Dec 2026)".
 - 8 Dec 2026 — Monthly round of 7 Dec (Signer 0.1.7): look-alikes now get the
   yellow warning and a "looks like" label, from one shared helper
   (`looksLike` in signMessage.js) so warning and label can't drift apart:

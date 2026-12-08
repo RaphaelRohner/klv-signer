@@ -21,3 +21,4 @@ history behind it. Nothing in them is secret (no keys, no passwords).
 | [23 Nov 2026](2026-11-23.md) | All fine (2 new variants collected) | Both fixed before 0.1.7 release (33e4303) |
 | [30 Nov 2026](2026-11-30.md) | Something needs a look (4 Low docs; 1 look-alike variant collected) | Doc fixes 30 Nov (58b8d75); the collected variant was missed then, fixed 8 Dec |
 | [7 Dec 2026](2026-12-07.md) | Something needs a look (3 new build-tool warnings, 5 monthly-round look-alikes, 1 open Low) | Warnings documented, look-alikes fixed in 0.1.7 (8 Dec), Low still open |
+| [8 Dec 2026](2026-12-08.md) (extra) | All fine (3 Low look-alike points collected) | All 3 fixed at once in 0.1.7 (8 Dec) |

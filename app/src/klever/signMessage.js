@@ -109,28 +109,37 @@ const LETTER_OR_NUMBER = /[\p{L}\p{Nd}\p{Nl}]/u;
 const PLAIN_DIGIT = /[0-9]/;
 const MATH_GREEK = /[\u{1D6A8}-\u{1D7CB}]/u;
 // Weekly check 7 Dec 2026: also the click letters ǀ ǁ ǂ ǃ (ǀ looks like l) and the
-// Latin Extended-D/E/F/G blocks (small capitals like ꜱ, which looks like s).
-const UNUSUAL_LATIN = /[\u01C0-\u01C3\u0250-\u02AF\u1D00-\u1DBF\u2100-\u218F\uA720-\uA7FF\uAB30-\uAB6F\uFF21-\uFF3A\uFF41-\uFF5A\u{10780}-\u{107BF}\u{1D400}-\u{1D6A5}\u{1D7CE}-\u{1D7FF}\u{1DF00}-\u{1DFFF}]/u;
+// Latin Extended-C/D/E/F/G blocks (small capitals like ꜱ, which looks like s;
+// ⱻ in Extended-C since 8 Dec).
+const UNUSUAL_LATIN = /[\u01C0-\u01C3\u0250-\u02AF\u1D00-\u1DBF\u2100-\u218F\u2C60-\u2C7F\uA720-\uA7FF\uAB30-\uAB6F\uFF21-\uFF3A\uFF41-\uFF5A\u{10780}-\u{107BF}\u{1D400}-\u{1D6A5}\u{1D7CE}-\u{1D7FF}\u{1DF00}-\u{1DFFF}]/u;
 const STYLED_LABEL = 'styled or unusual Latin';
 
 /*
  * Look-alikes that Unicode does NOT map to a plain letter or digit (they have
  * no "compatibility" form), so NFKC can't name them (weekly check 7 Dec 2026):
- * [first code, last code, plain character of the first code]. Codes in between
- * count up from there (🅰 A, 🅱 B …). A plain text of more than one character
- * (like '10') is used for that single code only.
+ * [first code, last code, what the first code looks like, step]. Codes in
+ * between count up from there: letters by one letter (🅰 A, 🅱 B …), numbers
+ * by `step` (❶ 1, ❷ 2 …; ㉈ 10, ㉉ 20 …). The list was completed on 8 Dec 2026
+ * by checking every Unicode character named circled/squared/negative/dingbat
+ * digit, number or letter against looksLike.
  */
 const LOOK_ALIKE_RANGES = [
+  // Letters: the plain letter of the first code, counting up (🅰 A, 🅱 B …).
   [0x1F150, 0x1F169, 'A'], // negative circled capitals 🅐–🅩
   [0x1F170, 0x1F189, 'A'], // negative squared capitals 🅰–🆉
+  [0x1F18A, 0x1F18A, 'P'], // crossed negative squared P 🆊 (8 Dec)
+  [0x1F1A5, 0x1F1A5, 'd'], // squared small d 🆥 (8 Dec)
   [0x1F1E6, 0x1F1FF, 'A'], // regional-indicator (flag) letters 🇦–🇿
-  [0x2776, 0x277E, '1'],   // dingbat negative circled digits ❶–❾
-  [0x277F, 0x277F, '10'],  // ❿
-  [0x2780, 0x2788, '1'],   // dingbat circled sans-serif digits ➀–➈
-  [0x2789, 0x2789, '10'],  // ➉
-  [0x278A, 0x2792, '1'],   // dingbat negative circled sans-serif digits ➊–➒
-  [0x2793, 0x2793, '10'],  // ➓
-  [0x1369, 0x1371, '1'],   // Ethiopic digits ፩–፱
+  // Numbers: the number of the first code, counting up by `step` (default 1).
+  [0x2776, 0x277F, 1],     // dingbat negative circled ❶–❿
+  [0x2780, 0x2789, 1],     // dingbat circled sans-serif ➀–➉
+  [0x278A, 0x2793, 1],     // dingbat negative circled sans-serif ➊–➓
+  [0x24EB, 0x24F4, 11],    // negative circled ⓫–⓴ (8 Dec)
+  [0x24F5, 0x24FE, 1],     // double circled ⓵–⓾ (8 Dec)
+  [0x24FF, 0x24FF, 0],     // negative circled zero ⓿ (8 Dec)
+  [0x1F10B, 0x1F10C, 0, 0], // dingbat circled zeros 🄋 🄌, both 0 (8 Dec)
+  [0x3248, 0x324F, 10, 10], // circled tens on a black square ㉈–㉏ = 10, 20 … 80 (8 Dec)
+  [0x1369, 0x1371, 1],     // Ethiopic digits ፩–፱
 ];
 // What NFKC may turn a look-alike into: plain letters/digits, optionally in
 // brackets or followed by a dot – ⒈ → "1.", ⑴ → "(1)", ⒜ → "(a)", Ⓓ → "D".
@@ -150,9 +159,11 @@ export function looksLike(c) {
   if (typeof c !== 'string' || c.length === 0) return null;
   const cp = c.codePointAt(0);
   if (cp >= 0x20 && cp <= 0x7e) return null; // plain keyboard character
-  for (const [from, to, first] of LOOK_ALIKE_RANGES) {
+  for (const [from, to, first, step = 1] of LOOK_ALIKE_RANGES) {
     if (cp >= from && cp <= to) {
-      return first.length === 1 ? String.fromCharCode(first.charCodeAt(0) + (cp - from)) : first;
+      return typeof first === 'number'
+        ? String(first + (cp - from) * step)
+        : String.fromCharCode(first.charCodeAt(0) + (cp - from));
     }
   }
   const plain = c.normalize('NFKC');
@@ -325,7 +336,10 @@ function describeCharacter(c) {
       // these look exactly like plain letters (ǀ like l, ꜱ like s) – weekly check 23 Nov.
       const base = c.normalize('NFD').replace(/\p{M}/gu, '');
       if (/^[A-Za-z]$/.test(base)) return 'Latin letter with accent';
-      return 'unusual Latin letter (some look exactly like plain ones, e.g. ǀ like l)';
+      // Only the blocks the warning also flags get the worrying wording; ß, ø,
+      // æ, ł, ð … are ordinary letters of other languages (weekly check 8 Dec 2026).
+      if (UNUSUAL_LATIN.test(c)) return 'unusual Latin letter (some look exactly like plain ones, e.g. ǀ like l)';
+      return 'Latin letter beyond A–Z (e.g. ß, ø, æ)';
     }
     return 'letter of another alphabet';
   }

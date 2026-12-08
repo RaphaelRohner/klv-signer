@@ -979,7 +979,7 @@ Install both new builds over the old ones (wallet and allowed apps stay).
       yellow "Cyrillic" warning as before. Tap **Show exact characters** →
       `Gr⟨U+00FC⟩⟨U+00DF⟩e ⟨U+0421⟩⟨U+041E⟩⟨U+0420⟩⟨U+0415⟩`, with the codes
       in yellow, and a list below: ü as "Latin letter with accent", ß as
-      "unusual Latin letter", С О Р Е as "Cyrillic letter", each with its
+      "Latin letter beyond A–Z (e.g. ß, ø, æ)" (since 8 Dec; before: "unusual"), С О Р Е as "Cyrillic letter", each with its
       bytes. Reject.
 - [ ] Two lines (`Line one` Enter `Line two`) → the view shows `⟨U+000A⟩`
       at the end of the first line and the second line below it. Reject.
@@ -996,6 +996,7 @@ Install both new builds over the old ones (wallet and allowed apps stay).
 - [ ] Look-alikes (monthly round 7 Dec 2026): copy `🅳evikins ❶ Kǀever` from
       here → the yellow warning "styled or unusual Latin". In the view: 🅳 as
       'looks like "D"', ❶ as 'looks like "1"', ǀ as "unusual Latin letter".
+      Also `⓫ ⓿ ㉈` → warning; labels 'looks like "11"', '"0"', '"10"'.
       Then `Grüße 2026` → **no** yellow warning. Reject both.
 - [ ] Font check (weekly check 30 Nov): in every view above, the brackets
       ⟨ ⟩ around the codes are drawn as real angle brackets – not as empty

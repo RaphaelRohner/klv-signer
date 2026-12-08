@@ -323,3 +323,40 @@ test('look-alikes (weekly check 7 Dec 2026): warning and label for every one, sa
   assert.equal(looksLike(''), null);
   assert.equal(looksLike(undefined), null);
 });
+
+test('look-alikes, completed (extra check 8 Dec 2026): every circled/squared number and letter', () => {
+  const W = ['styled or unusual Latin'];
+  const what = (c) => characterView(c).special[0].what;
+  const cases = [
+    ['⓿', '0'], ['⓫', '11'], ['⓴', '20'],   // ⓿ ⓫ ⓴
+    ['⓵', '1'], ['⓾', '10'],                     // ⓵ ⓾
+    ['㉈', '10'], ['㉏', '80'],                    // ㉈ ㉏
+    [ch(0x1F10B), '0'], [ch(0x1F10C), '0'],                // 🄋 🄌
+    [ch(0x1F18A), 'P'], [ch(0x1F1A5), 'd'],                // 🆊 🆥
+    ['➓', '10'], ['፱', '9'],                     // ➓ ፱ (counting still right)
+  ];
+  for (const [c, plain] of cases) {
+    const code = c.codePointAt(0).toString(16);
+    assert.equal(looksLike(c), plain, code);
+    assert.equal(what(c), `looks like "${plain}" (styled or letter-like character)`, code);
+    assert.deepEqual(otherLetters('Sign in ' + c), W, code);
+  }
+  // Every code in the double-circled and negative-circled runs counts up correctly
+  for (let i = 0; i < 10; i++) assert.equal(looksLike(String.fromCodePoint(0x24F5 + i)), String(i + 1));
+  for (let i = 0; i < 10; i++) assert.equal(looksLike(String.fromCodePoint(0x24EB + i)), String(i + 11));
+  // ⱻ (small capital turned e, Latin Extended-C) warns like ꜱ
+  assert.deepEqual(otherLetters('K' + 'ⱻ' + 'ver'), W);
+  // ™ ª º: Unicode short forms of letters – warned, labelled with their plain form
+  assert.deepEqual(otherLetters('Klever' + '™'), W);
+  assert.deepEqual(otherLetters('1' + 'ª'), W);
+  assert.deepEqual(otherLetters('1' + 'º'), W);
+  assert.equal(what('™'), 'looks like "TM" (styled or letter-like character)');
+  // ß ø æ: ordinary letters of other languages – calm label, no warning
+  for (const c of ['ß', 'ø', 'æ']) {
+    assert.equal(what(c), 'Latin letter beyond A–Z (e.g. ß, ø, æ)', c);
+    assert.deepEqual(otherLetters('a' + c), [], c);
+  }
+  // the worrying wording stays for real look-alikes
+  assert.match(what('ǀ'), /^unusual Latin letter/);
+  assert.match(what('ꜱ'), /^unusual Latin letter/);
+});
