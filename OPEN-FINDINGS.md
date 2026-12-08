@@ -27,7 +27,18 @@ Monday of the month). Not collected but handled at once, as before:
 anything that could make a text pass as a transaction, hide or reorder
 part of what's signed, or concerns transactions, keys or the Android side.
 
-(none at the moment – the round of 7 Dec 2026 fixed all collected points)
+- Low (third extra check, 8 Dec 2026) — Old number signs like Old Italic
+  `𐌠` (looks like "I"), `𐌢` (like "X") and Aegean `𐄇` (like "l") get no
+  yellow warning and are labelled "number sign"; they do show as codes in
+  "Show exact characters". Also about 75 other unwarned signs (㋀ ㏠ ℉ ⅟ ↉ …).
+- Low (third extra check, 8 Dec 2026) — 47 characters such as `µ`, `ℏ`, `ℵ`,
+  `𝚤` get the warning "styled or unusual Latin" but the label "letter of
+  another alphabet": both sound cautious, they just don't match.
+
+Decided 8 Dec 2026 (Raphael): after three extra checks in one day, further
+look-alike corners of Unicode are collected for the next monthly round
+(Monday 4 Jan 2027) instead of being chased at once; "Show exact characters"
+is the safety net for them.
 
 ## Accepted
 
@@ -51,10 +62,13 @@ part of what's signed, or concerns transactions, keys or the Android side.
   forms with commas, dots, colons or slashes count as look-alikes (🄁–🄊
   "0,"–"9,", ㏂ "a.m.", ㏘ "p.m.", ℅ "c/o", 🄪 "〔S〕"), and 🄍 as "0". A test
   now checks over all of Unicode up to U+1FFFF that no character has a calm
-  label with a warning or a worrying label without one. A sweep after the fix
-  left only unit signs like ℃ ㎍ ㏀ (they mix ° μ Ω ∕ with letters and can't
-  spell a name) and the fractions ½ ¼ (number signs) unwarned. SECURITY.md
-  footer date and two wording points corrected.
+  label with a warning or a worrying label without one. My sweep after the
+  fix only looked at characters named circled/squared/dingbat/Latin etc.;
+  among those, only unit signs like ℃ ㎍ ㏀ and the fractions ½ ¼ stayed
+  unwarned. (Corrected after the third extra check of 8 Dec: about 75 more
+  characters outside that sweep are unwarned too, e.g. East Asian date and
+  hour signs ㋀ ㏠, ℉, ⅟, ↉, and the old number signs collected below.)
+  SECURITY.md footer date and two wording points corrected.
 - 8 Dec 2026 — Extra check of 8 Dec (3 Low, collected; fixed at once in 0.1.7):
   (1) ⓿, ⓫–⓴, 🄋, 🄌 got no warning – every Unicode character named a
   circled/squared/negative/dingbat digit, number or letter was then checked
