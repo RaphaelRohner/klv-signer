@@ -971,36 +971,51 @@ Install both new builds over the old ones (wallet and allowed apps stay).
   for German, Polish and Turkish letters. ✔
 
 **F38. "Show exact characters" on the text-signing screen (21 Nov 2026, Signer 0.1.7; suggested by jenniferseward)**
-- [ ] Example app → "Sign a text": `Sign in to Devikins` → the Signer opens the
+- [x] Example app → "Sign a text": `Sign in to Devikins` → the Signer opens the
       approval screen. Tap **Show exact characters** → the text appears again
       in a second box, and the note says "Only plain keyboard characters".
       Tap **Hide exact characters** → the box disappears. Reject.
-- [ ] `Grüße СОРЕ` (the second word is Cyrillic; copy it from here) → the
+- [x] `Grüße СОРЕ` (the second word is Cyrillic; copy it from here) → the
       yellow "Cyrillic" warning as before. Tap **Show exact characters** →
       `Gr⟨U+00FC⟩⟨U+00DF⟩e ⟨U+0421⟩⟨U+041E⟩⟨U+0420⟩⟨U+0415⟩`, with the codes
       in yellow, and a list below: ü as "Latin letter with accent", ß as
       "Latin letter beyond A–Z (e.g. ß, ø, æ)" (since 8 Dec; before: "unusual"), С О Р Е as "Cyrillic letter", each with its
       bytes. Reject.
-- [ ] Two lines (`Line one` Enter `Line two`) → the view shows `⟨U+000A⟩`
+- [x] Two lines (`Line one` Enter `Line two`) → the view shows `⟨U+000A⟩`
       at the end of the first line and the second line below it. Reject.
-- [ ] The reviewer's case: copy `Sign in to Dеvikins​` from here (it has a
+- [x] The reviewer's case: copy `Sign in to Dеvikins​` from here (it has a
       Cyrillic е **and** an invisible zero-width space at the end) into the
       example app's "Sign a text" box → refused straight away with "invisible
       or special characters", no approval screen.
-- [ ] Fake codes (weekly checks 23 and 30 Nov): `D[U+0435]vikins` and
+- [x] Fake codes (weekly checks 23 and 30 Nov): `D[U+0435]vikins` and
       `D<U+0435>vikins` → the view shows both as plain text: not yellow, not
       underlined, no shaded background (real codes use ⟨ ⟩ and have all three). `Ⓓevikins` (copy it from
       here) → the yellow warning "styled or unusual Latin" (since the monthly
       round of 7 Dec 2026), and in the view `⟨U+24B9⟩evikins` with the label
       'looks like "D"'. Reject both.
-- [ ] Look-alikes (monthly round 7 Dec 2026): copy `🅳evikins ❶ Kǀever` from
+- [x] Look-alikes (monthly round 7 Dec 2026): copy `🅳evikins ❶ Kǀever` from
       here → the yellow warning "styled or unusual Latin". In the view: 🅳 as
       'looks like "D"', ❶ as 'looks like "1"', ǀ as "unusual Latin letter".
       Also `⓫ ⓿ ㉈` → warning; labels 'looks like "11"', '"0"', '"10"'.
       Then `Grüße 2026` → **no** yellow warning. Reject both.
-- [ ] Font check (weekly check 30 Nov): in every view above, the brackets
+- [x] Font check (weekly check 30 Nov): in every view above, the brackets
       ⟨ ⟩ around the codes are drawn as real angle brackets – not as empty
       boxes or question marks.
+- F38 passed on 8 Dec 2026 (Signer 0.1.7, versionCode 8, release check OK,
+  SHA-256 764e619f…efe30f2), tested by Raphael. Notes: (1) copying the
+  reviewer's case via email dropped the invisible zero-width space, so the
+  refusal named the mixed alphabets instead – also a correct refusal; the
+  case with the invisible character is covered by an automated test.
+  (2) The shading behind codes and the ⟨ ⟩ brackets are a bit hard to notice,
+  but what the view shows is clear (collected for the round of 4 Jan 2027).
+  Release phone test (RELEASING.md step 7), same day: installed over 0.1.6
+  with `adb install -r` – wallet and connected apps kept, password and
+  fingerprint work; a 0.1 KLV testnet transfer from the example app was
+  signed and sent. (The test wallet had to be refilled from the testnet
+  faucet first: the node answered "account not found" – the example app
+  asks the node before the Signer is involved. The "new receiver" extra
+  confirmation asked for the address's last characters and the password,
+  as set up.)
 
 ---
 

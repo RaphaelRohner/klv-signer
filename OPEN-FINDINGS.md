@@ -35,6 +35,11 @@ part of what's signed, or concerns transactions, keys or the Android side.
   `𝚤` get the warning "styled or unusual Latin" but the label "letter of
   another alphabet": both sound cautious, they just don't match.
 
+- Low (phone test F38, 8 Dec 2026, Raphael) — In "Show exact characters" the
+  shading behind codes and the ⟨ ⟩ brackets are a bit hard to notice on the
+  phone (underline and colour are clear). Possible: a stronger shade or a
+  border.
+
 Decided 8 Dec 2026 (Raphael): after three extra checks in one day, further
 look-alike corners of Unicode are collected for the next monthly round
 (Monday 4 Jan 2027) instead of being chased at once; "Show exact characters"
