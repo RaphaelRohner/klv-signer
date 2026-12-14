@@ -84,7 +84,7 @@ From `app/`:
    decrypt, the address derived from the key must equal the vault's address.
    scrypt engine: react-native-quick-crypto, self-checked against
    @noble/hashes on first use, with @noble fallback.
-5. Wallet derivation: `@klever/connect-crypto` 0.2.0 (pinned). BIP-39 →
+5. Wallet derivation: `@klever/connect-crypto` 0.2.1 (pinned). BIP-39 →
    SLIP-10 Ed25519 at m/44'/690'/0'/0'/0'. Verified against an independent
    implementation (test vector in `tests/crypto.test.js`).
 6. Klever signing: Ed25519 signature over blake2b-256 of the transaction's

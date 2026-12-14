@@ -46,6 +46,8 @@ package couldn't send anything out.
 | `expo-screen-capture` | 57.0.4 | Blocking screenshots on sensitive screens | Expo | locked |
 | `qrcode-generator` | 2.0.4 | Draws your address as a QR code (Receive screen). Added 1 Oct 2026: MIT, no dependencies, no install scripts, no network code; only ever sees the public address | Kazuhiko Arase | exact |
 
+Note (weekly check of 14 Dec 2026): the two test-only Klever packages `@klever/connect-provider` 0.2.2 and `@klever/connect-transactions` 0.1.8 (dev dependencies, used only by the tests on the Mac, never in the app) still bring their own copy of `@klever/connect-crypto` 0.2.0. The app itself uses 0.2.1; the 0.2.1 fix (a PEM key file's error message could print the key) doesn't matter for tests that never load PEM files.
+
 "exact" = the version is written exactly in `package.json`; "locked" = fixed by
 `package-lock.json` (Expo's own packages follow the Expo version, 57).
 
@@ -86,7 +88,9 @@ package couldn't send anything out.
      in `deepmerge` 4.3.1 (inside `@expo/config`), and
      [GHSA-3g3m-2fjr-6pw4](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4) /
      [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)
-     in `glob` 13.0.6 and `minimatch` 10.2.6 (inside `@expo/cli`,
+     in `glob` 13.0.6 and `minimatch` 10.2.6 (minimatch also
+     [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4),
+     noted by the weekly check of 14 Dec 2026; inside `@expo/cli`,
      `@expo/config`, `@expo/config-plugins`, `@expo/fingerprint` and
      `@expo/metro-config`): build tools on the Mac only; Expo's app code
      doesn't load them. `node-forge` also gained 11 more advisories (TLS,
@@ -105,7 +109,8 @@ package couldn't send anything out.
      (a source map's contents can leak into the output). It's the code
      shrinker `metro-minify-terser` under `@expo/metro`, running on the Mac
      while bundling. Not in the app.
-   - (added 8 Dec 2026) **`ws` 7.5.13 / 8.22.0, high:**
+   - (added 8 Dec 2026) **`ws` 7.5.13, high** (the 8.x copy is 8.23.1 since the
+     0.1.7 update, not affected; weekly check 14 Dec 2026):
      [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)
      (a server using `ws` can be made to use up memory). The **exception to the
      "only under `@expo/*`" rule:** besides Expo's build tools (`@expo/cli`,
